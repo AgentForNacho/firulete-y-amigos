@@ -1,90 +1,77 @@
 <!doctype html>
 <html lang="es-AR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex,nofollow">
-  <meta name="theme-color" content="#FFF0E3">
-  <meta name="description" content="Firulete y Amigos. Cosas bien pensadas para la casa que compartís con tus animales. Vista previa de marca.">
-  <title>Firulete y Amigos · La casa es de todos</title>
-  <link rel="icon" type="image/svg+xml" href="assets/mismo-techo.svg">
-  <link rel="stylesheet" href="styles.css?v=jardin-r01">
-  <script defer src="app.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fff0e3">
+<meta name="description" content="Firulete y Amigos. Ideas para convivir mejor con perros y gatos, del sillón al paseo.">
+<title>Firulete y Amigos · La casa es de todos</title>
+<link rel="icon" href="assets/mismo-techo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="casa-r02.css">
+<script defer src="casa-r02.js"></script>
 </head>
 <body>
-  <a class="skip" href="#principal">Saltar al contenido</a>
-  <div class="preview"><span></span> Vista previa de marca <b>·</b> Tienda aún no disponible</div>
-  <header class="top shell" id="inicio">
-    <a class="brand" href="#inicio" aria-label="Firulete y Amigos, inicio"><img src="assets/mismo-techo.svg" alt="" width="45" height="45"><span>Firulete<i> y Amigos</i></span></a>
-    <button class="menu" type="button" aria-expanded="false" aria-controls="nav" hidden>Menú <span aria-hidden="true">+</span></button>
-    <nav id="nav" aria-label="Principal"><a href="#rutinas">Colecciones</a><a href="#criterio">Cómo elegimos</a><a href="#preguntas">Preguntas</a></nav>
-  </header>
-  <main id="principal">
-    <section class="hero hero--jardin" aria-labelledby="title">
-      <figure class="hero-garden">
-        <img src="assets/portada-jardin-1536.webp"
-             srcset="assets/portada-jardin-768.webp 768w, assets/portada-jardin-1536.webp 1536w"
-             sizes="100vw" alt="Un perro de orejas caídas y un gato atigrado juntos en un jardín."
-             fetchpriority="high" width="1536" height="708">
-      </figure>
-      <div class="hero-content shell">
-        <div>
-          <p class="micro">FIRULETE Y AMIGOS</p>
-          <h1 id="title">La casa es de todos.</h1>
-          <p class="hero-lead">Accesorios para vivir mejor con perros y gatos.</p>
-        </div>
-        <a class="button hero-action" href="#rutinas">Explorá por rutina <span aria-hidden="true">↘</span></a>
+<a class="skip" href="#principal">Saltar al contenido</a>
+<div class="notice">Firulete y Amigos · Estamos preparando la tienda</div>
+<header class="top shell" id="inicio">
+  <a class="brand" href="#inicio" aria-label="Firulete y Amigos, inicio"><img src="assets/mismo-techo.svg" alt="" width="42" height="42"><span>Firulete <i>y Amigos</i></span></a>
+  <nav aria-label="Principal"><a href="#rutinas">La casa</a><a href="#empezar">Guía</a><a href="#preguntas">Ayuda</a></nav>
+</header>
+<main id="principal">
+  <section class="opening shell" aria-labelledby="titulo">
+    <div><p class="label"><span></span> PARA CASAS CON PERROS Y GATOS</p><h1 id="titulo">La casa es<br>de <em>todos.</em></h1></div>
+    <div class="opening-side"><p>Para el pelo que queda en el sillón, el agua que termina en el piso y la correa que nunca está donde la dejaste.</p><a class="pill" href="#rutinas">Recorré la casa <span aria-hidden="true">↘</span></a></div>
+  </section>
+  <section id="rutinas" class="house shell" aria-labelledby="casa-titulo" data-active="sillon">
+    <div class="scene-head"><h2 id="casa-titulo">Una casa, tres momentos</h2><span aria-hidden="true">01 — 03</span></div>
+    <div class="scene">
+      <picture>
+        <source type="image/webp" srcset="assets/casa-editorial-800.webp 800w, assets/casa-editorial-1536.webp 1536w" sizes="(max-width: 700px) 96vw, 92vw">
+        <img src="assets/casa-editorial-1536.webp" width="1536" height="768" alt="Un perro y un gato comparten un living con un sillón, un rincón de comida y una puerta de madera." fetchpriority="high">
+      </picture>
+      <div class="scene-shade"></div>
+      <div class="scene-badge">EL MAPA DE FIRULETE</div>
+      <div class="map-controls" aria-label="Puntos del living">
+        <button class="pin pin-sillon" type="button" data-choice="sillon" aria-pressed="true" aria-label="01 Sillón"><span>01</span></button>
+        <button class="pin pin-mesa" type="button" data-choice="mesa" aria-pressed="false" aria-label="02 Comida"><span>02</span></button>
+        <button class="pin pin-paseo" type="button" data-choice="paseo" aria-pressed="false" aria-label="03 Paseo"><span>03</span></button>
       </div>
-    </section>
-    <div class="motto"><div class="shell"><span>PARA LOS DÍAS DE TODOS LOS DÍAS</span><img src="assets/mismo-techo.svg" width="32" height="32" alt=""><span>HECHO PARA CONVIVIR</span></div></div>
-
-    <section id="rutinas" class="shell collections" aria-labelledby="collections-title">
-      <header class="section-head"><div><p class="micro">01 / LA COLECCIÓN</p><h2 id="collections-title">Los pequeños rituales<br>de <em>vivir juntos.</em></h2></div><p>Tres momentos que se repiten. Tres maneras de hacerlos un poco más simples.</p></header>
-      <div class="collection-grid">
-        <article class="collection card-home"><div class="photo category-photo"><img src="assets/casa.webp" alt="" height="800" width="1100" loading="lazy"></div><div class="card-label"><div><p class="micro">01 / ACOMODARSE</p><h3>En casa.</h3></div><a class="round" href="#casa" aria-label="En casa: por dónde empezar" data-routine-link="casa">↗</a></div><p>Para cuando el sillón es de todos, de verdad.</p></article>
-        <article class="collection card-table"><div class="photo category-photo"><img src="assets/mesa.webp" alt="" height="800" width="1100" loading="lazy"></div><div class="card-label"><div><p class="micro">02 / SERVIR</p><h3>A la mesa.</h3></div><a class="round" href="#mesa" aria-label="A la mesa: por dónde empezar" data-routine-link="mesa">↗</a></div><p>Un rincón para comer y tomar agua, sin complicarlo.</p></article>
-        <article class="collection card-walk"><div class="photo category-photo"><img src="assets/paseo.webp" alt="" height="800" width="1100" loading="lazy"></div><div class="card-label"><div><p class="micro">03 / SALIR</p><h3>De paseo.</h3></div><a class="round" href="#paseo" aria-label="De paseo: por dónde empezar" data-routine-link="paseo">↗</a></div><p>De la vuelta a la manzana a una tarde afuera.</p></article>
-      </div>
-    </section>
-
-    <section class="criteria" id="criterio" aria-labelledby="criterion-title">
-      <div class="shell criteria-grid">
-        <div class="criteria-copy"><p class="micro">02 / CRITERIO FIRULETE</p><h2 id="criterion-title">No todo lo nuevo<br>hace <em>falta.</em></h2><p>Antes de sumar algo a Firulete, nos hacemos tres preguntas.</p><div class="criteria-mark"><img src="assets/mismo-techo.svg" alt="" width="110" height="110"><span>BAJO<br>EL MISMO<br>TECHO.</span></div></div>
-        <ol class="criteria-list">
-          <li><span>01</span><div><h3>¿Resuelve algo real?</h3><p>Tiene que servir para una tarea concreta, no solo quedar bien en una foto.</p></div></li>
-          <li><span>02</span><div><h3>¿Es fácil de usar y cuidar?</h3><p>Buscamos que el modo de uso y el cuidado se puedan explicar sin vueltas.</p></div></li>
-          <li><span>03</span><div><h3>¿Podemos decir sus límites?</h3><p>Lo que no hayamos comprobado se señala. Para elegir bien, importa tanto para qué sirve como para qué no.</p></div></li>
-        </ol>
-      </div>
-    </section>
-
-    <section class="shell starter" id="empezar" aria-labelledby="starter-title">
-      <div><p class="micro">03 / GUÍA FIRULETE</p><h2 id="starter-title">¿Por dónde <em>empezar?</em></h2><p>Elegí la rutina que más se te complica. Estas preguntas ayudan antes de comprar cualquier cosa.</p></div>
-      <div class="accordions">
-        <details id="casa" open><summary><span class="index">01</span><span>Quiero disfrutar más el sillón.</span></summary><p>Fijate de qué material es el tapizado y dónde se acumula más pelo: en una zona amplia, en las costuras o entre los almohadones. Cualquier herramienta nueva, probala primero en un lugar poco visible.</p></details>
-        <details id="mesa"><summary><span class="index">02</span><span>Quiero ordenar el rincón de comida.</span></summary><p>Medí el espacio que ya usa tu animal y pensá dónde lavás y secás los recipientes. Un rincón fácil de alcanzar y de limpiar vale más que llenarlo de accesorios.</p></details>
-        <details id="paseo"><summary><span class="index">03</span><span>Quiero salir sin olvidarme nada.</span></summary><p>Separá lo básico de la vuelta corta de lo que llevás a una salida larga. Dejá correa y bolsitas juntas cerca de la puerta y agregá agua si vas a estar más tiempo afuera.</p></details>
-      </div>
-    </section>
-
-    <section class="shell faq" id="preguntas" aria-labelledby="questions-title">
-      <div><p class="micro">04 / SIN VUELTAS</p><h2 id="questions-title">Lo que está<br><em>bueno saber.</em></h2></div>
-      <div class="accordions">
-        <details><summary><span>¿Ya puedo comprar?</span></summary><p>Todavía no. Esta es una vista previa de Firulete y Amigos: no hay carrito, cobros ni pedidos habilitados.</p></details>
-        <details><summary><span>¿Cómo van a funcionar los envíos?</span></summary><p>Todavía no están definidos. Antes de habilitar compras vamos a informar cómo se calculan el costo y los plazos de entrega.</p></details>
-        <details><summary><span>¿Y si necesito un cambio o devolución?</span></summary><p>Publicaremos las condiciones y el canal de atención cuando la tienda esté habilitada. Esta vista previa no admite pedidos.</p></details>
-        <details><summary><span>¿Las fotos muestran el catálogo final?</span></summary><p>No. Las fotos ilustran momentos de la marca. No representan disponibilidad, características ni modelos confirmados.</p></details>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="shell footer-top">
-      <div><p class="micro">FIRULETE Y AMIGOS</p><p class="footer-tag">La vida juntos<br>se siente <em>en casa.</em></p></div>
-      <img class="footer-mark" src="assets/mismo-techo.svg" width="150" height="150" alt="">
-      <nav aria-label="Secciones al pie"><a href="#rutinas">Colecciones</a><a href="#criterio">Cómo elegimos</a><a href="#preguntas">Preguntas</a><a href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a></nav>
     </div>
-    <div class="shell footer-bottom"><span>Firulete y Amigos</span><span>Vista previa · Sin tienda ni pedidos</span></div>
-  </footer>
+    <div class="house-body">
+       <div class="selector" aria-label="Elegir una rutina">
+         <button type="button" data-choice="sillon" aria-pressed="true"><small>01</small> Sillón</button>
+         <button type="button" data-choice="mesa" aria-pressed="false"><small>02</small> Comida</button>
+         <button type="button" data-choice="paseo" aria-pressed="false"><small>03</small> Paseo</button>
+       </div>
+       <div class="stories" aria-live="polite">
+         <article class="story" data-story="sillon"><p class="label">01 / EL SILLÓN</p><h3>Hay lugar para todos.<br>Para los pelos, no tanto.</h3><p>Antes de elegir cómo sacarlos, fijate si quedan en las costuras o se aferran a la tela. Probá cualquier herramienta nueva en una zona poco visible.</p><a class="story-link" href="#empezar">Leé la guía del sillón <span aria-hidden="true">↗</span></a></article>
+         <article class="story" data-story="mesa"><p class="label">02 / LA COMIDA</p><h3>El agua, mejor<br>dentro del bowl.</h3><p>Si el bowl se mueve cuando comen, probá una base antideslizante y lavable. Medí el rincón antes: también tiene que quedar espacio para limpiar.</p><a class="story-link" href="#ayuda">Sobre Firulete <span aria-hidden="true">↗</span></a></article>
+         <article class="story" data-story="paseo"><p class="label">03 / EL PASEO</p><h3>La vuelta a la manzana<br>empieza en la puerta.</h3><p>Dejá correa y bolsitas en el mismo lugar. Para una salida larga, sumá agua y revisá que el arnés esté bien ajustado antes de salir.</p><a class="story-link" href="#ayuda">Sobre Firulete <span aria-hidden="true">↗</span></a></article>
+       </div>
+    </div>
+  </section>
+  <section id="criterio" class="field">
+    <div class="shell field-inner" id="empezar">
+      <div><p class="label"><span></span> GUÍA 01 / PELOS Y TAPIZADOS</p><h2>Antes de limpiar,<br>mirá la <em>tela.</em></h2><p>No todos los sillones se limpian igual. Tres pasos para saber por dónde empezar, sin comprar nada.</p></div>
+      <ol>
+        <li><b>01</b><div><h3>Leé la etiqueta de cuidado.</h3><p>La indicación del fabricante manda. Si no conocés la tela, no empieces con agua ni con un cepillo duro.</p></div></li>
+        <li><b>02</b><div><h3>Separá lo suelto de lo adherido.</h3><p>Primero retirá lo suelto. Revisá costuras y almohadones por separado: no siempre necesitan el mismo tratamiento.</p></div></li>
+        <li><b>03</b><div><h3>Probá en un lugar escondido.</h3><p>Pasá suavemente por detrás de un almohadón. Si la tela se engancha o cambia de aspecto, frená.</p></div></li>
+      </ol>
+    </div>
+  </section>
+  <section class="help shell" id="ayuda" aria-labelledby="ayuda-titulo">
+    <div><p class="label"><span></span> ESTADO DE LA TIENDA</p><h2 id="ayuda-titulo">Primero la casa.<br><em>Después, la tienda.</em></h2><p>Firulete y Amigos está en preparación. La casa y sus guías ya se pueden recorrer. No tomamos pedidos ni cobramos todavía.</p></div>
+    <div id="preguntas">
+      <details><summary>¿Puedo comprar desde acá?</summary><p>No. Cuando habilitemos la tienda, la ficha va a mostrar el precio y vas a poder consultar las condiciones de entrega antes de pagar.</p></details>
+      <details><summary>¿Cuándo vamos a conocer los envíos y cambios?</summary><p>Antes de abrir la tienda publicaremos las zonas, costos y plazos de entrega, y cómo pedir ayuda con un pedido o un cambio.</p></details>
+      <details><summary>¿La foto muestra productos disponibles?</summary><p>No. La escena ilustra situaciones de la casa. No muestra un catálogo ni un producto probado.</p></details>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="shell foot"><div class="foot-brand"><img src="assets/mismo-techo.svg" width="58" height="58" alt=""><div><strong>Firulete y Amigos</strong><span>Ideas para vivir bajo el mismo techo.</span></div></div><nav aria-label="Al pie"><a href="#rutinas">La casa</a><a href="#empezar">Guía</a><a href="#ayuda">Ayuda</a><a href="#inicio">Volver arriba ↑</a></nav></div>
+</footer>
 </body>
 </html>
