@@ -12,7 +12,8 @@
 <link rel="stylesheet" href="tienda-r03.css">
 <link rel="stylesheet" href="editorial-r04b.css">
 <script defer src="casa-r04.js"></script>
-<script defer src="tienda-r03.js"></script>
+<link rel="stylesheet" href="portada-r05.css">
+<script defer src="tienda-r05.js"></script>
 </head>
 <body>
 <a class="skip" href="#principal">Saltar al contenido</a>
@@ -36,14 +37,21 @@
   </div>
 </header>
 <main id="principal" class="store">
-  <section class="campaign shell" aria-labelledby="titulo">
-    <div class="campaign-body">
-      <p class="label"><span></span> PERROS, GATOS Y TODO LO QUE COMPARTIMOS</p>
-      <h1 id="titulo">La casa<br>es de <em>todos.</em></h1>
-      <p class="campaign-deck">Para los pelos del sillón, el rincón de comida y la correa que nunca está donde la dejaste.</p>
-      <a class="pill" href="#categorias">Explorá las categorías <span aria-hidden="true">↗︎</span></a>
+  <section class="hero-wide" aria-labelledby="titulo">
+    <picture class="hero-wide__photo">
+      <source media="(max-width: 43.99rem)" srcset="assets/hero-patio-movil-r05.webp" width="780" height="920">
+      <img width="1760" height="880" src="assets/hero-patio-r05.webp" alt="Un perro de orejas caídas y un gato atigrado en el patio de una casa, a la luz de la tarde." fetchpriority="high">
+    </picture>
+    <div class="hero-wide__shade"></div>
+    <div class="shell hero-wide__inner">
+      <div class="hero-wide__copy">
+        <p class="label"><span></span> PERROS, GATOS Y TODO LO QUE COMPARTIMOS</p>
+        <h1 id="titulo">La casa es<br>de <em>todos.</em></h1>
+        <p class="hero-wide__desc">Para los pelos del sillón, el rincón de comida y la correa que nunca está donde la dejaste.</p>
+        <a class="pill hero-wide__cta" href="#categorias">Explorá las categorías <span aria-hidden="true">→</span></a>
+      </div>
     </div>
-    <picture class="campaign-media"><source srcset="assets/casa-editorial-800.webp 800w, assets/casa-editorial-1536.webp 1536w" sizes="(max-width: 700px) 96vw, 57vw"><img width="1536" height="768" src="assets/casa-editorial-1536.webp" alt="Un perro y un gato juntos sobre el sillón de su casa." fetchpriority="high"></picture>
+    <div class="shell hero-wide__sign" aria-hidden="true"><span></span> FIRULETE EN CASA <b>01</b></div>
   </section>
   <section class="info-bar shell" aria-label="Información de Firulete">
     <a href="#destacados" data-find="todo"><span aria-hidden="true">01</span><span><strong>Guías para el día a día</strong><small>Para perros y gatos</small></span></a>
@@ -135,8 +143,21 @@
     <a class="pill" href="ayuda/">Ver preguntas frecuentes <span aria-hidden="true">→</span></a>
   </aside>
 </main>
-<footer>
-  <div class="shell foot"><div class="foot-brand"><img src="assets/mismo-techo.svg" width="58" height="58" alt=""><div><strong>Firulete y Amigos</strong><span>Ideas para vivir bajo el mismo techo.</span></div></div><nav aria-label="Al pie"><a href="#rutinas">La casa</a><a href="#empezar">Guía</a><a href="ayuda/">Ayuda</a><a href="#inicio">Volver arriba ↑</a></nav></div>
+<footer class="site-footer" aria-label="Información de Firulete">
+  <div class="shell footer-lead">
+    <div><p class="label"><span></span> BAJO EL MISMO TECHO</p><h2>La vida con ellos <em>es mejor.</em></h2></div>
+    <a class="footer-cta" href="#destacados">Explorá las guías <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="shell footer-main">
+    <div class="footer-identity">
+      <a href="#inicio" aria-label="Firulete y Amigos, inicio"><img src="assets/mismo-techo.svg" width="54" height="54" alt=""><strong>Firulete <i>y Amigos</i></strong></a>
+      <p>Ideas para compartir la casa con perros y gatos, del sillón al paseo.</p>
+    </div>
+    <nav aria-label="Por mascota"><h3>Por mascota</h3><a href="?mascota=perro#destacados">Perros</a><a href="?mascota=gato#destacados">Gatos</a><a href="#categorias">Ver categorías</a></nav>
+    <nav aria-label="Mundo Firulete"><h3>Mundo Firulete</h3><a href="#rutinas">La casa interactiva</a><a href="#destacados">Guías destacadas</a><a href="#empezar">Guía de tapizados</a></nav>
+    <nav aria-label="Ayuda"><h3>Ayuda</h3><a href="ayuda/">Preguntas frecuentes</a><a href="ayuda/#compras">Compras y pagos</a><a href="ayuda/#entrega">Envíos y cambios</a></nav>
+  </div>
+  <div class="shell footer-bottom"><p><span class="footer-dot"></span>Tienda en preparación. Aún no tomamos pedidos.</p><a href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a></div>
 </footer>
 </body>
 </html>
