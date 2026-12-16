@@ -9,21 +9,73 @@
 <title>Firulete y Amigos · La casa es de todos</title>
 <link rel="icon" href="assets/mismo-techo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="casa-r02.css">
+<link rel="stylesheet" href="tienda-r03.css">
 <script defer src="casa-r02.js"></script>
+<script defer src="tienda-r03.js"></script>
 </head>
 <body>
 <a class="skip" href="#principal">Saltar al contenido</a>
-<div class="notice">Firulete y Amigos · Estamos preparando la tienda</div>
-<header class="top shell" id="inicio">
-  <a class="brand" href="#inicio" aria-label="Firulete y Amigos, inicio"><img src="assets/mismo-techo.svg" alt="" width="42" height="42"><span>Firulete <i>y Amigos</i></span></a>
-  <nav aria-label="Principal"><a href="#rutinas">La casa</a><a href="#empezar">Guía</a><a href="#preguntas">Ayuda</a></nav>
+<div class="notice">Firulete y Amigos <span aria-hidden="true">·</span> La tienda está en preparación</div>
+<header id="inicio" class="store-header">
+  <div class="store-top shell">
+    <a class="brand" href="#inicio" aria-label="Firulete y Amigos, inicio"><img src="assets/mismo-techo.svg" alt="" width="44" height="44"><span>Firulete <i>y Amigos</i></span></a>
+    <form class="store-search" role="search" action="#destacados">
+      <label class="sr-only" for="buscar">Buscar en las guías de Firulete</label>
+      <input id="buscar" name="q" type="search" placeholder="Buscá: pelos, paseo, comederos…" />
+      <button type="submit" aria-label="Buscar guías"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></button>
+    </form>
+    <a class="store-help" href="#ayuda"><span aria-hidden="true">?</span> Ayuda</a>
+  </div>
+  <div class="menu-band">
+    <nav class="store-nav shell" aria-label="Principal">
+      <a href="#destacados" data-find="perro">Perros</a><a href="#destacados" data-find="gato">Gatos</a>
+      <a href="#categorias">Categorías</a><a href="#destacados" data-find="todo">Guías</a>
+      <a href="#rutinas">La casa Firulete</a>
+    </nav>
+  </div>
 </header>
-<main id="principal">
-  <section class="opening shell" aria-labelledby="titulo">
-    <div><p class="label"><span></span> PARA CASAS CON PERROS Y GATOS</p><h1 id="titulo">La casa es<br>de <em>todos.</em></h1></div>
-    <div class="opening-side"><p>Para el pelo que queda en el sillón, el agua que termina en el piso y la correa que nunca está donde la dejaste.</p><a class="pill" href="#rutinas">Recorré la casa <span aria-hidden="true">↘</span></a></div>
+<main id="principal" class="store">
+  <section class="campaign shell" aria-labelledby="titulo">
+    <div class="campaign-body">
+      <p class="label"><span></span> PERROS, GATOS Y TODO LO QUE COMPARTIMOS</p>
+      <h1 id="titulo">La casa<br>es de <em>todos.</em></h1>
+      <p class="campaign-deck">Para los pelos del sillón, el rincón de comida y la correa que nunca está donde la dejaste.</p>
+      <a class="pill" href="#categorias">Explorá las categorías <span aria-hidden="true">↗︎</span></a>
+    </div>
+    <picture class="campaign-media"><source srcset="assets/casa-editorial-800.webp 800w, assets/casa-editorial-1536.webp 1536w" sizes="(max-width: 700px) 96vw, 57vw"><img width="1536" height="768" src="assets/casa-editorial-1536.webp" alt="Un perro y un gato juntos sobre el sillón de su casa." fetchpriority="high"></picture>
   </section>
-  <section id="rutinas" class="house shell" aria-labelledby="casa-titulo" data-active="sillon">
+  <section class="info-bar shell" aria-label="Información de Firulete">
+    <a href="#destacados" data-find="todo"><span aria-hidden="true">01</span><span><strong>Guías para el día a día</strong><small>Para perros y gatos</small></span></a>
+    <a href="#rutinas"><span aria-hidden="true">02</span><span><strong>La casa Firulete</strong><small>Tres rutinas para recorrer</small></span></a>
+    <a href="#ayuda"><span aria-hidden="true">03</span><span><strong>Estado de la tienda</strong><small>Aún no tomamos pedidos</small></span></a>
+  </section>
+  <section class="store-section shell" id="categorias" aria-labelledby="categorias-titulo">
+    <div class="shelf-title"><div><p class="label">EXPLORÁ POR NECESIDAD</p><h2 id="categorias-titulo">Categorías</h2></div><p>Elegí qué querés resolver en casa o en el paseo.</p></div>
+    <div class="category-list">
+      <a href="#destacados" class="category" data-find="limpieza"><span class="category-art t1"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 31q7-9 18-4l6 3 7-9 3 3-4 14H11zM12 20l3-5 3 5m15-6 2-4 2 4M25 16v5m-2-3h4"/></svg></span><strong>Limpieza del hogar</strong></a>
+      <a href="#destacados" class="category" data-find="higiene"><span class="category-art t2"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="m13 34 19-19 5 5-19 19a3.5 3.5 0 0 1-5-5zM27 11l10-3 6 6-3 10m-9-10 6 6M7 16l4 2m1-8 2 3"/></svg></span><strong>Aseo y cepillado</strong></a>
+      <a href="#destacados" class="category" data-find="comida"><span class="category-art t3"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 24h32l-4 12H12zM6 24h36M20 18c0-5 8-5 8 0m-12-2 1-3m15 3-1-3"/></svg></span><strong>Comederos y agua</strong></a>
+      <a href="#destacados" class="category" data-find="paseo"><span class="category-art t4"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M22 35c-10 1-11-9-4-12l11-4c4-2 6-5 4-9-2-4-8-3-10 1-2 5 3 8 7 9 5 2 6 7 3 12-4 6-12 8-17 5m19-3 5-2 2 4-5 3z"/></svg></span><strong>Paseo y viaje</strong></a>
+      <a href="#destacados" class="category" data-find="descanso"><span class="category-art t5"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 33c1-5 2-13 6-14 5-2 15-2 20 0 4 1 5 9 6 14v3H8zm5-4c5 1 17 1 22 0M13 17l2-5m20 5-2-5"/></svg></span><strong>Descanso</strong></a>
+    </div>
+  </section>
+  <section class="store-section shelf" id="destacados" aria-labelledby="destacados-titulo">
+    <div class="shell">
+      <div class="shelf-title"><div><p class="label">FIRULETE RECOMIENDA</p><h2 id="destacados-titulo">Guías destacadas</h2></div><p>Ideas prácticas para empezar. Los productos se sumarán cuando estén disponibles.</p></div>
+      <div class="filters" aria-label="Filtrar por mascota"><button type="button" data-find="todo" aria-pressed="true">Todas</button><button type="button" data-find="perro" aria-pressed="false">Perros</button><button type="button" data-find="gato" aria-pressed="false">Gatos</button></div>
+      <p class="results-status" id="estado-filtro" aria-live="polite"></p>
+      <p class="empty" hidden id="sin-resultados">No encontramos una guía para esa búsqueda. Probá con «pelos», «gatos» o «paseo».</p>
+      <div class="items">
+        <details class="item" data-tags="perro gato limpieza pelos tapizado sillón sofá alfombra" id="guia-pelos"><summary><img src="assets/casa.webp" alt="" loading="lazy" width="1100" height="800"><span class="item-label">LIMPIEZA</span><strong>Cómo sacar pelos del sillón</strong><span class="open-guide">Abrir guía <span aria-hidden="true">↗︎</span></span></summary><div class="item-content"><p>Empezá por la etiqueta del tapizado. Retirá el pelo suelto y probá la herramienta en un rincón oculto antes de pasarla por todo el sillón.</p><a href="#empezar">Ver la guía completa</a></div></details>
+        <details class="item" data-tags="perro gato comida comedero comederos agua bowl bebedero" id="guia-comida"><summary><img src="assets/mesa.webp" alt="" loading="lazy" width="1100" height="800"><span class="item-label">COMIDA Y AGUA</span><strong>Un rincón de comida más fácil de limpiar</strong><span class="open-guide">Abrir guía <span aria-hidden="true">↗︎</span></span></summary><div class="item-content"><p>Elegí un lugar donde puedas levantar recipientes y limpiar el piso sin mover muebles. Si el bowl se desliza, probá con una base lavable.</p></div></details>
+        <details class="item" data-tags="perro perros paseo viaje correa arnés agua" id="guia-paseo"><summary><img src="assets/paseo.webp" alt="" loading="lazy" width="1100" height="800"><span class="item-label">PASEO</span><strong>Qué llevar a la vuelta y a una salida larga</strong><span class="open-guide">Abrir guía <span aria-hidden="true">↗︎</span></span></summary><div class="item-content"><p>Para la vuelta corta, dejá correa y bolsitas juntas. Si vas a salir más tiempo, sumá agua y revisá que el arnés esté bien ajustado antes de salir.</p></div></details>
+        <details class="item item-note peach" data-tags="perro gato aseo higiene cepillado cepillo pelo" id="guia-aseo"><summary><span class="note-art" aria-hidden="true">01<span> / </span>ASEO</span><span class="item-label">ASEO Y CEPILLADO</span><strong>Cómo empezar una rutina de cepillado</strong><span class="open-guide">Abrir guía <span aria-hidden="true">↗︎</span></span></summary><div class="item-content"><p>Empezá con sesiones cortas, sin tironear nudos. Si tu mascota se incomoda, interrumpí y retomá en otro momento. Para nudos pegados a la piel, pedí orientación a un profesional.</p></div></details>
+        <details class="item item-note cream" data-tags="gato gatos descanso cama manta refugio rincón" id="guia-descanso"><summary><span class="note-art" aria-hidden="true">02<span> / </span>CALMA</span><span class="item-label">DESCANSO PARA GATOS</span><strong>Dónde armar un rincón de descanso</strong><span class="open-guide">Abrir guía <span aria-hidden="true">↗︎</span></span></summary><div class="item-content"><p>Fijate dónde elige dormir tu gato. Priorizá un sitio tranquilo, estable y con entrada y salida libres. Si agregás una manta, elegí una que puedas lavar.</p></div></details>
+      </div>
+    </div>
+  </section>
+  <section id="rutinas" class="house shell shelf-house" aria-labelledby="casa-titulo" data-active="sillon">
+    <div class="shelf-title"><div><p class="label">EL MUNDO FIRULETE</p><p class="sub-heading">Una casa para recorrer.</p></div><p>Tocá el sillón, el rincón de comida o la puerta para descubrir un consejo.</p></div>
     <div class="scene-head"><h2 id="casa-titulo">Una casa, tres momentos</h2><span aria-hidden="true">01 — 03</span></div>
     <div class="scene">
       <picture>
