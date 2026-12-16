@@ -10,7 +10,8 @@
 <link rel="icon" href="assets/mismo-techo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="casa-r02.css">
 <link rel="stylesheet" href="tienda-r03.css">
-<script defer src="casa-r02.js"></script>
+<link rel="stylesheet" href="editorial-r04.css">
+<script defer src="casa-r04.js"></script>
 <script defer src="tienda-r03.js"></script>
 </head>
 <body>
@@ -24,7 +25,7 @@
       <input id="buscar" name="q" type="search" placeholder="Buscá: pelos, paseo, comederos…" />
       <button type="submit" aria-label="Buscar guías"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></button>
     </form>
-    <a class="store-help" href="#ayuda"><span aria-hidden="true">?</span> Ayuda</a>
+    <a class="store-help" href="ayuda/"><span aria-hidden="true">?</span> Ayuda</a>
   </div>
   <div class="menu-band">
     <nav class="store-nav shell" aria-label="Principal">
@@ -97,33 +98,45 @@
          <button type="button" data-choice="paseo" aria-pressed="false"><small>03</small> Paseo</button>
        </div>
        <div class="stories" aria-live="polite">
-         <article class="story" data-story="sillon"><p class="label">01 / EL SILLÓN</p><h3>Hay lugar para todos.<br>Para los pelos, no tanto.</h3><p>Antes de elegir cómo sacarlos, fijate si quedan en las costuras o se aferran a la tela. Probá cualquier herramienta nueva en una zona poco visible.</p><a class="story-link" href="#empezar">Leé la guía del sillón <span aria-hidden="true">↗</span></a></article>
-         <article class="story" data-story="mesa"><p class="label">02 / LA COMIDA</p><h3>El agua, mejor<br>dentro del bowl.</h3><p>Si el bowl se mueve cuando comen, probá una base antideslizante y lavable. Medí el rincón antes: también tiene que quedar espacio para limpiar.</p><a class="story-link" href="#ayuda">Sobre Firulete <span aria-hidden="true">↗</span></a></article>
-         <article class="story" data-story="paseo"><p class="label">03 / EL PASEO</p><h3>La vuelta a la manzana<br>empieza en la puerta.</h3><p>Dejá correa y bolsitas en el mismo lugar. Para una salida larga, sumá agua y revisá que el arnés esté bien ajustado antes de salir.</p><a class="story-link" href="#ayuda">Sobre Firulete <span aria-hidden="true">↗</span></a></article>
+         <article class="story" data-story="sillon"><p class="label">01 / EL SILLÓN</p><h3>Menos pelos en el sillón</h3><p>Revisá las costuras y probá primero en un rincón oculto.</p><a class="story-link" href="#empezar">Leé la guía del sillón <span aria-hidden="true">↗</span></a></article>
+         <article class="story" data-story="mesa"><p class="label">02 / LA COMIDA</p><h3>El agua, dentro del bowl</h3><p>Si el bowl se desliza, probá con una base lavable que no resbale.</p><a class="story-link" href="ayuda/">Sobre Firulete <span aria-hidden="true">↗</span></a></article>
+         <article class="story" data-story="paseo"><p class="label">03 / EL PASEO</p><h3>Listos para salir</h3><p>Dejá correa y bolsitas juntas. Para una salida larga, sumá agua.</p><a class="story-link" href="ayuda/">Sobre Firulete <span aria-hidden="true">↗</span></a></article>
        </div>
     </div>
   </section>
-  <section id="criterio" class="field">
-    <div class="shell field-inner" id="empezar">
-      <div><p class="label"><span></span> GUÍA 01 / PELOS Y TAPIZADOS</p><h2>Antes de limpiar,<br>mirá la <em>tela.</em></h2><p>No todos los sillones se limpian igual. Tres pasos para saber por dónde empezar, sin comprar nada.</p></div>
-      <ol>
-        <li><b>01</b><div><h3>Leé la etiqueta de cuidado.</h3><p>La indicación del fabricante manda. Si no conocés la tela, no empieces con agua ni con un cepillo duro.</p></div></li>
-        <li><b>02</b><div><h3>Separá lo suelto de lo adherido.</h3><p>Primero retirá lo suelto. Revisá costuras y almohadones por separado: no siempre necesitan el mismo tratamiento.</p></div></li>
-        <li><b>03</b><div><h3>Probá en un lugar escondido.</h3><p>Pasá suavemente por detrás de un almohadón. Si la tela se engancha o cambia de aspecto, frená.</p></div></li>
-      </ol>
-    </div>
+  <section id="criterio" class="guide" aria-labelledby="guia-title">
+    <header class="guide-title shell" id="empezar">
+      <p class="label"><span></span> GUÍA FIRULETE · PELOS Y TAPIZADOS</p>
+      <h2 id="guia-title">Antes de limpiar,<br>mirá la <em>tela.</em></h2>
+      <p>Tres pasos para sacar pelos del sillón sin maltratar el tapizado.</p>
+      <nav aria-label="Pasos de la guía"><a href="#etiqueta">01 · Etiqueta</a><a href="#pelo-suelto">02 · Pelo suelto</a><a href="#prueba-tela">03 · Prueba</a></nav>
+    </header>
+    <section class="guide-step step-one" id="etiqueta" aria-labelledby="etiqueta-title">
+      <div class="shell step-layout">
+        <figure><img src="assets/guia-etiqueta-r04.webp" width="620" height="620" loading="lazy" alt="Una mano revisa la etiqueta en la costura de un almohadón de lino."></figure>
+        <div class="step-copy"><p class="label">PASO 01 · LEÉ ANTES DE LIMPIAR</p><h3 id="etiqueta-title">Buscá la etiqueta de cuidado.</h3><p>Revisá debajo del almohadón o atrás del sillón. La indicación del fabricante manda. Si no encontrás la etiqueta, evitá el agua y los cepillos duros hasta saber cómo se cuida la tela.</p></div>
+      </div>
+    </section>
+    <section class="guide-step step-two" id="pelo-suelto" aria-labelledby="pelo-title">
+      <div class="shell step-layout">
+        <figure><img src="assets/guia-pelo-r04.webp" width="620" height="620" loading="lazy" alt="Una mano retira pelo suelto de un tapizado beige, junto a un rodillo."></figure>
+        <div class="step-copy"><p class="label">PASO 02 · EMPEZÁ POR LA SUPERFICIE</p><h3 id="pelo-title">Retirá primero el pelo suelto.</h3><p>Empezá por el asiento y el respaldo. Después mirá las costuras y los bordes: si el pelo sigue enganchado, no frotes fuerte para sacarlo.</p></div>
+      </div>
+    </section>
+    <section class="guide-step step-three" id="prueba-tela" aria-labelledby="prueba-title">
+      <div class="shell step-layout">
+        <figure><img src="assets/guia-prueba-r04.webp" width="620" height="620" loading="lazy" alt="Una mano prueba un cepillo suave en una esquina poco visible del almohadón."></figure>
+        <div class="step-copy"><p class="label">PASO 03 · PROBÁ EN CHICO</p><h3 id="prueba-title">Antes de seguir, probá en un rincón.</h3><p>Hacé una pasada suave en la parte de atrás del almohadón, donde no se vea. Si la tela se engancha o cambia de aspecto, frená antes de usar la herramienta en todo el sillón.</p></div>
+      </div>
+    </section>
   </section>
-  <section class="help shell" id="ayuda" aria-labelledby="ayuda-titulo">
-    <div><p class="label"><span></span> ESTADO DE LA TIENDA</p><h2 id="ayuda-titulo">Primero la casa.<br><em>Después, la tienda.</em></h2><p>Firulete y Amigos está en preparación. La casa y sus guías ya se pueden recorrer. No tomamos pedidos ni cobramos todavía.</p></div>
-    <div id="preguntas">
-      <details><summary>¿Puedo comprar desde acá?</summary><p>No. Cuando habilitemos la tienda, la ficha va a mostrar el precio y vas a poder consultar las condiciones de entrega antes de pagar.</p></details>
-      <details><summary>¿Cuándo vamos a conocer los envíos y cambios?</summary><p>Antes de abrir la tienda publicaremos las zonas, costos y plazos de entrega, y cómo pedir ayuda con un pedido o un cambio.</p></details>
-      <details><summary>¿La foto muestra productos disponibles?</summary><p>No. La escena ilustra situaciones de la casa. No muestra un catálogo ni un producto probado.</p></details>
-    </div>
-  </section>
+  <aside class="help-teaser shell" id="ayuda" aria-labelledby="titulo-ayuda">
+    <div id="preguntas"><p class="label">CENTRO DE AYUDA</p><h2 id="titulo-ayuda">¿Te quedó alguna duda?</h2><p>Qué hay disponible hoy y cómo vamos a informar compras, envíos y cambios.</p></div>
+    <a class="pill" href="ayuda/">Ver preguntas frecuentes <span aria-hidden="true">→</span></a>
+  </aside>
 </main>
 <footer>
-  <div class="shell foot"><div class="foot-brand"><img src="assets/mismo-techo.svg" width="58" height="58" alt=""><div><strong>Firulete y Amigos</strong><span>Ideas para vivir bajo el mismo techo.</span></div></div><nav aria-label="Al pie"><a href="#rutinas">La casa</a><a href="#empezar">Guía</a><a href="#ayuda">Ayuda</a><a href="#inicio">Volver arriba ↑</a></nav></div>
+  <div class="shell foot"><div class="foot-brand"><img src="assets/mismo-techo.svg" width="58" height="58" alt=""><div><strong>Firulete y Amigos</strong><span>Ideas para vivir bajo el mismo techo.</span></div></div><nav aria-label="Al pie"><a href="#rutinas">La casa</a><a href="#empezar">Guía</a><a href="ayuda/">Ayuda</a><a href="#inicio">Volver arriba ↑</a></nav></div>
 </footer>
 </body>
 </html>
