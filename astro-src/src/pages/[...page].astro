@@ -1,26 +1,46 @@
 ---
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import FirGuide from '../components/FirGuide.astro';
+import FirGuideIndex from '../components/FirGuideIndex.astro';
+import library from '../content/fir-guide-library';
 export function getStaticPaths(){
  const source=import.meta.glob('../data/*.json',{eager:true,import:'default'});
- return Object.values(source).map(doc=>({params:{page:doc.path||undefined},props:{doc}}));
+ const base=Object.values(source).map(doc=>({params:{page:doc.path||undefined},props:{doc,guide:null}}));
+ return [...base,...library.map(guide=>({params:{page:'guias/'+guide.slug},props:{doc:null,guide}}))];
 }
-const {doc}=Astro.props;
-const pageBody=doc.body.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/gi, "");
+const {doc,guide}=Astro.props;
+const path=doc?.path??('guias/'+guide.slug);
+const isLibrary=doc?.path==='guias' && library.length>0;
+const pageBody=doc?.body.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/gi, "")??'';
 const root=import.meta.env.BASE_URL.replace(/\/?$/,'/');
 ---
 <!doctype html>
 <html lang="es-AR">
 <head>
   <meta charset="utf-8" />
-  <Fragment set:html={doc.head} />
+  {guide ? <>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="theme-color" content="#fff0e3" />
+    <title>{guide.title} · Firulete y Amigos</title>
+    <meta name="description" content={guide.description} />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content={guide.title} />
+    <meta property="og:description" content={guide.description} />
+    <meta property="og:image" content={new URL(root+'assets/guias-r21/'+guide.slug+'.webp',Astro.site).toString()} />
+    <link rel="icon" href={root+'assets/mismo-techo.svg'} type="image/svg+xml" />
+    <link rel="stylesheet" href={root+'casa-r02.css'} />
+  </> : <Fragment set:html={doc.head} />}
   <link rel="stylesheet" href={root+'astro-shared-r08.css'} />
   <link rel="stylesheet" href={root+'fr-footer-r20.css'} />
+  {(guide||isLibrary)&&<link rel="stylesheet" href={root+'guia-biblioteca-r21.css'} />}
   <script is:inline defer src={root+'astro-shared-r08.js'}></script>
+  {isLibrary&&<script is:inline defer src={root+'guia-biblioteca-r21.js'}></script>}
 </head>
-<body class={doc.bodyClass || undefined}>
-  <Header route={doc.path} />
-  <Fragment set:html={pageBody} />
+<body class={doc?.bodyClass || undefined}>
+  <Header route={path} />
+  {guide ? <FirGuide guide={guide} library={library} /> : isLibrary ? <FirGuideIndex library={library} /> : <Fragment set:html={pageBody} />}
   <Footer />
 </body>
 </html>

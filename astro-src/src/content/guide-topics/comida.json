@@ -1,0 +1,298 @@
+[
+  {
+    "category": "Comida y agua",
+    "primaryFilter": "comida",
+    "slug": "perro-come-demasiado-rapido",
+    "title": "Mi perro come demasiado rápido: qué probar sin cambiarle la ración",
+    "description": "Observá cómo come, probá cambios simples en el comedor y aprendé cuándo dejar de experimentar y consultar al veterinario.",
+    "eyebrow": "COMIDA PARA PERROS",
+    "pet": "perro",
+    "sections": [
+      {
+        "id": "paso-mirar",
+        "title": "Miralo comer antes de comprar nada",
+        "html": "<p>Acabás de apoyar el plato y, cuando te das vuelta, ya está vacío. Antes de asumir que tu perro pasa hambre o que necesita un accesorio, mirá una comida habitual de principio a fin. No hace falta cronometrarlo con precisión: importa más si come tranquilo, si hace pausas, si puede alejarse y si aparecen tos, arcadas o comida devuelta. Dos perros pueden terminar igual de rápido y vivir momentos muy distintos.</p><p>Anotá qué había en el plato, quién estaba cerca y si el ritmo cambió hace poco. Un perro recién llegado puede comer pendiente de lo que hace otro; uno que siempre tuvo buen apetito puede tragar rápido aun estando solo. La observación sirve para elegir un cambio concreto, no para diagnosticarle nada.</p>"
+      },
+      {
+        "id": "paso-ambiente",
+        "title": "Sacá la competencia del comedor",
+        "html": "<p>Si conviven dos perros, probá darles de comer en habitaciones distintas, con una puerta o barrera que ambos toleren. No alcanza con poner dos platos separados por un metro si uno sigue mirando o intenta acercarse al otro. Dejá que cada uno termine sin que el otro tenga acceso al plato. Tampoco uses la comida para hacer una prueba de obediencia o para comprobar si te deja tocarle el bowl.</p><p>Si come solo, buscá un rincón firme donde no tenga que esquivar piernas, chicos o una puerta que se abre de golpe. Poné el plato a nivel y fijate si patina. Si lo único que cambió fue el lugar y ahora hace pausas, ya encontraste algo útil. Si se pone rígido, gruñe o protege la comida, no lo corrijas ni le saques el plato a la fuerza: pedí orientación profesional.</p>"
+      },
+      {
+        "id": "paso-comedero",
+        "title": "Probá una barrera simple, no un desafío imposible",
+        "html": "<p>Un comedero lento tiene relieves que separan el alimento en pequeñas cantidades; un juguete dispensador lo libera de a poco. No hacen lo mismo. Para un perro que se frustra fácil, empezá por la opción más sencilla de alcanzar. La primera vez usá una parte de su ración habitual y quedate cerca para ver qué hace. El resto puede ir en su plato de siempre. No sumes premios por encima de la ración para que se interese.</p><ul><li><strong>Si come alimento seco:</strong> una bandeja amplia y limpia permite separar parte de la ración en montoncitos. Si lo empuja todo y junta los granos, la bandeja no está cumpliendo su función.</li><li><strong>Si come húmedo:</strong> revisá si puede alcanzar los bordes sin forzar el hocico y si podés lavar todos los recovecos después. No improvises un material que no sabés si admite alimentos.</li><li><strong>Si mastica o vuelca el accesorio:</strong> cortá la prueba y elegí otra alternativa. Evitá usar piedras, piezas sueltas u objetos caseros dentro del plato.</li></ul>"
+      },
+      {
+        "id": "paso-comparacion",
+        "title": "Usá la misma ración y compará comidas parecidas",
+        "html": "<p>Hacé un cambio por vez: primero el ambiente, después el tipo de plato, por ejemplo. Compará comidas del mismo momento del día. Si probás el comedero nuevo justo después de un paseo largo y el anterior durante un día tranquilo, no vas a saber cuánto influyó el accesorio. Prestá atención a las pausas y a cuánta facilidad tiene para llegar a la comida; tardar más no vale la pena si termina angustiado o deja parte de su ración sin poder alcanzarla.</p><p>Si tiene una dieta indicada o querés dividir las comidas, no cambies cantidad, frecuencia o composición por tu cuenta para resolver el apuro. Consultalo con su veterinario, especialmente si es cachorro, toma medicación o tiene antecedentes digestivos. Una idea de enriquecimiento no sustituye su plan de alimentación.</p>"
+      },
+      {
+        "id": "paso-alertas",
+        "title": "Cuándo dejar de probar y buscar ayuda",
+        "html": "<p>Si el apuro apareció de golpe, si el hambre parece distinta a la habitual o si ves tos o alimento devuelto repetidamente, vale la pena consultar. Para que la conversación sea más útil, anotá cuándo empezó, qué comió y qué pasó después. Si podés registrar una comida sin distraerlo ni demorar atención, un video breve puede ayudar a mostrar qué viste.</p><p><strong>Arcadas repetidas sin que salga nada, abdomen distendido o decaimiento intenso son señales de urgencia.</strong> Si aparecen, llamá a una guardia veterinaria de inmediato; no esperes a ver si mejora con otro plato. Comer más despacio puede ser un objetivo práctico, pero ningún comedero garantiza prevenir una urgencia digestiva.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuál es el tiempo normal para terminar el plato?",
+        "a": "No hay un tiempo ideal que sirva para todos los perros y tamaños de ración. Compará sus propias comidas y observá pausas, comodidad y cambios respecto de su rutina."
+      },
+      {
+        "q": "¿Un comedero lento sirve para todos?",
+        "a": "No. Algunos perros se frustran, tiran el plato o no alcanzan la comida. Priorizá acceso cómodo, apoyo firme y lavado fácil. Probalo con una parte de la ración y supervisión."
+      },
+      {
+        "q": "¿Una base antideslizante también hace que coma más lento?",
+        "a": "No está pensada para eso. Puede ser útil si el bowl patina, pero no cambia cómo se reparte la comida ni reemplaza el control de la competencia entre mascotas."
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Base para comederos",
+        "why": "Idea de catálogo para estabilizar el rincón si el bowl se mueve. No está a la venta ni reemplaza un comedero lento.",
+        "filter": "comida",
+        "pet": "perro",
+        "filterPet": "perro"
+      }
+    ],
+    "sources": [
+      {
+        "label": "VCA Animal Hospitals · Feeding a Dog Who Loves to Eat",
+        "url": "https://vcahospitals.com/palmetto/know-your-pet/feeding-a-canine-glutton",
+        "note": "Explica estrategias de alimentación y dispositivos que dificultan el acceso rápido; usar la ración habitual como punto de partida."
+      },
+      {
+        "label": "Cornell University College of Veterinary Medicine · Gastric dilatation volvulus",
+        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/gastric-dilatation-volvulus-gdv-or-bloat",
+        "note": "Identifica síntomas de dilatación-torsión gástrica como motivo de atención urgente; no implica que un accesorio prevenga la afección."
+      }
+    ],
+    "imageAlt": "Perro comiendo de un plato con relieves mientras una persona observa de cerca.",
+    "filterPet": "perro",
+    "wordCount": 777
+  },
+  {
+    "category": "Comida y agua",
+    "primaryFilter": "comida",
+    "slug": "donde-poner-agua-gato",
+    "title": "Dónde poner el agua de tu gato para que pueda tomar tranquilo",
+    "description": "Elegí ubicaciones accesibles, separá el agua de otros recursos y probá opciones sin depender de comprar una fuente.",
+    "eyebrow": "AGUA PARA GATOS",
+    "pet": "gato",
+    "sections": [
+      {
+        "id": "paso-elegir",
+        "title": "Empezá por un lugar que él pueda usar sin interrupciones",
+        "html": "<p>Un bowl recién lleno no ayuda mucho si el gato tiene que esquivar a un perro, caminar al lado de una puerta que golpea o meterse hasta el fondo de un rincón sin salida. Antes de comprar nada, observá por dónde circula cuando la casa está tranquila. Elegí un punto accesible en ese recorrido, con suelo firme y espacio para acercarse y retirarse sin quedar atrapado. No tiene que ser al lado de su plato de comida ni el lugar más práctico para vos en la cocina.</p><p>Si hay varios gatos, observá también cuándo se acerca cada uno. Que nunca se peleen no significa que todos puedan usar el mismo punto con comodidad: uno puede esperar a que el otro se vaya. Ofrecé lugares distintos, no dos bowls juntos como única opción. La separación física tiene más valor si ofrece caminos diferentes.</p>"
+      },
+      {
+        "id": "paso-separar",
+        "title": "Separá el agua de la litera y ofrecé otra opción lejos de la comida",
+        "html": "<p>Las guías de ambiente felino recomiendan distribuir recursos como bebida, alimento y bandeja sanitaria. No hay una distancia exacta en centímetros que funcione para todas las casas. Lo importante es que para tomar no tenga que acercarse a la litera y que pueda elegir un punto aparte del comedero. Si vivís en un monoambiente, usá esquinas o lados distintos de un mueble, siempre con paso libre y sin colgar cables cerca.</p><p>No le retires de golpe el bowl que ya usa para obligarlo a aprender otro camino. Poné el nuevo en paralelo, mantené los dos limpios y observá cuáles visita. En un dúplex o casa con escalera, considerá al menos un punto accesible sin subir o bajar, en especial si el gato se mueve con dificultad. Una ventana bonita no sirve si tiene que saltar para llegar al agua.</p>"
+      },
+      {
+        "id": "paso-probar",
+        "title": "Una prueba simple: cambiá una cosa por vez",
+        "html": "<ol><li><strong>Primero el lugar.</strong> Duplicá un recipiente que ya conozca o poné uno parecido en un punto distinto. Así comparás ambientes, no el ambiente y el bowl a la vez.</li><li><strong>Después el recipiente.</strong> Si querés probar otro, variá ancho o altura sin quitar las opciones que usa. Lo importante es que sea estable, esté intacto y se pueda limpiar bien; no compres por una promesa universal sobre la forma.</li><li><strong>Por último, el movimiento.</strong> Una fuente puede atraer a algunos gatos, pero a otros les molesta el ruido o no les interesa. Dejá siempre un recipiente quieto disponible mientras probás. Cambiar filtro, limpiar bomba y lavar las piezas también cuenta: si no podés sostener esa rutina, un bowl simple es una opción razonable.</li></ol>"
+      },
+      {
+        "id": "paso-mantener",
+        "title": "Que quede cómodo para llenar y lavar todos los días",
+        "html": "<p>Buscá un lugar al que puedas llevar el bowl limpio sin derramar agua y donde te acuerdes de revisarlo. Cambiá el agua con regularidad y lavá el recipiente como parte de la rutina, en vez de completar siempre sobre lo que quedó. Si entra sol directo, se junta pelo de ventilador o un perro lo vuelca, vas a tener que dedicarle más tiempo. Correrlo un poco puede resolverlo mejor que sumar otro accesorio.</p><p>Para un gato chico, mayor o con movilidad limitada, verificá que alcance el agua sin tener que estirar de más el cuello o apoyarse en un borde inestable. Si un animal de la casa invade el punto, buscá un acceso alternativo apropiado sin dejar al gato sin agua de un día para el otro. Una base lavable puede ayudar si el piso queda mojado; no sustituye la limpieza ni hace que un gato tome más por sí sola.</p>"
+      },
+      {
+        "id": "paso-cambios",
+        "title": "Qué podés observar y cuándo conviene consultar",
+        "html": "<p>Mirá si visita el punto, si se acerca sin dudar y si empieza a usar el bowl nuevo por elección. No tomes como medida exacta lo que bajó el nivel: puede haberse evaporado, derramado o lo pudo tomar otro animal. La comida húmeda y la seca aportan cantidades distintas de agua, así que mirar solo el bowl no alcanza para interpretar cuánto recibe.</p><p>Si hay un cambio marcado en cuánto toma u orina, si deja de comer, vomita repetidamente o lo ves decaído, consultá al veterinario en vez de probar varias ubicaciones y esperar. Nunca limites el acceso al agua para medir consumo. Tampoco agregues sal, caldos u otros ingredientes para que beba por tu cuenta: algunos no son adecuados para gatos o para su dieta indicada.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Sirve dejar el agua al lado de la comida?",
+        "a": "Puede seguir usando ese bowl. Le daría también un punto separado, sin quitar la opción anterior de golpe. Así puede mostrar qué lugar prefiere sin perder acceso."
+      },
+      {
+        "q": "¿Necesita una fuente sí o sí?",
+        "a": "No. Una fuente es una alternativa, no un requisito. Si la probás, mantené agua quieta disponible y verificá que puedas hacer la limpieza que pide el fabricante."
+      },
+      {
+        "q": "¿Cuántos bowls pongo si tengo dos gatos?",
+        "a": "Ofrecé más de un punto en lugares distintos y mirá si ambos acceden de verdad. Dos bowls pegados pueden funcionar como una sola estación si un gato controla ese paso."
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Base para comederos",
+        "why": "Idea de catálogo para proteger el piso cerca del bowl si salpica. No promete mejorar la hidratación y no está a la venta.",
+        "filter": "comida",
+        "pet": "gato",
+        "filterPet": "gato"
+      }
+    ],
+    "sources": [
+      {
+        "label": "AAFP e ISFM · Feline Environmental Needs Guidelines",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11383066/",
+        "note": "Guía de las asociaciones felinas sobre recursos esenciales múltiples y separados, incluidos agua, alimento y bandeja sanitaria."
+      },
+      {
+        "label": "Cornell Feline Health Center · Hydration",
+        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hydration",
+        "note": "Orientación veterinaria sobre hidratación y formas de ofrecer agua; respalda consultar ante cambios relevantes."
+      }
+    ],
+    "imageAlt": "Gato acercándose a un recipiente de agua en un rincón tranquilo.",
+    "filterPet": "gato",
+    "wordCount": 786
+  },
+  {
+    "category": "Comida y agua",
+    "primaryFilter": "comida",
+    "slug": "limpiar-comedero-bebedero-mascotas",
+    "title": "Cómo limpiar el comedero y el bebedero de tu mascota",
+    "description": "Una rutina práctica para lavar bowls de comida y agua, limpiar las bases y decidir cuándo desarmar una fuente o reemplazar un recipiente.",
+    "eyebrow": "HIGIENE DE LA COMIDA",
+    "pet": "",
+    "sections": [
+      {
+        "id": "paso-frecuencia",
+        "title": "Cuándo lavarlos sin convertirlo en una tarea enorme",
+        "html": "<p>El bowl puede verse vacío y quedar con una película resbaladiza, restos de grasa o alimento pegado en el borde. Enjuagarlo y volver a llenarlo no es lo mismo que lavarlo. Para una rutina simple, lavá el comedero después de cada uso, especialmente si tuvo alimento húmedo, y el bebedero al menos una vez al día. Si ves restos, suciedad o agua turbia antes de ese momento, cambiala y lavá el recipiente en el acto.</p><p>La FDA recomienda lavar y secar los platos de comida y utensilios de servir después de cada uso. El CDC distingue utensilios de alimento húmedo, seco y recipientes de agua. Si te cuesta acordarte, enganchá el lavado del plato a la comida y el del agua a una renovación que ya hagas todos los días. Que parezca limpio no cambia la rutina de base.</p>"
+      },
+      {
+        "id": "paso-lavado",
+        "title": "Lavado a mano, paso a paso",
+        "html": "<ol><li><strong>Retirá los restos.</strong> Tirar comida vieja no es lo mismo que guardar lo que quedó. No la devuelvas al envase original. Seguí las instrucciones de conservación del alimento si todavía corresponde refrigerarlo.</li><li><strong>Lavá con agua y detergente.</strong> Pasá una esponja o cepillo dedicado por el interior, borde exterior y base. En comederos con relieves, repasá los canales y rincones. Si algo quedó adherido, dejá remojar según el material y fregá de nuevo.</li><li><strong>Enjuagá completamente.</strong> Confirmá que no queden espuma, restos ni sensación resbaladiza. Si quedan, no los disimules rellenando el bowl.</li><li><strong>Secá antes de guardar.</strong> Dejá escurrir en un lugar limpio o secá con un paño limpio. El bebedero se puede rellenar con agua fresca cuando ya esté lavado y enjuagado; no hace falta dejar al animal esperando a que se seque.</li></ol>"
+      },
+      {
+        "id": "paso-fuentes",
+        "title": "Fuentes, bases y piezas que suelen quedar olvidadas",
+        "html": "<p>Una fuente no se limpia solo vaciando el depósito. Desenchufala antes de desmontarla y seguí el manual para identificar qué partes se pueden mojar, si se abre la bomba y cuándo corresponde limpiar o cambiar el filtro. No mandes la bomba ni una parte eléctrica al lavavajillas. Si no podés limpiar una unión o ves deterioro que retiene suciedad, revisá si el fabricante ofrece repuesto. Mientras esté fuera de uso, dejá un bowl con agua disponible.</p><p>Pasá un paño por el piso o limpiá la base que junta salpicaduras. Si es antideslizante, mirá también la cara inferior: la humedad puede quedar atrapada aunque arriba parezca seca. Esperá a que el piso y la base estén secos antes de volver a apoyarla. No uses el mismo paño húmedo para el bowl, el piso y la mesada de cocina.</p>"
+      },
+      {
+        "id": "paso-desinfectar",
+        "title": "Limpiar no es lo mismo que desinfectar",
+        "html": "<p>El lavado retira restos y suciedad; la desinfección es otro paso. Para el uso cotidiano, no hace falta convertir cada lavado en un procedimiento con químicos. Si tu veterinario o una indicación sanitaria recomienda desinfectar, primero limpiá. Usá solo un producto adecuado para el material, para el uso indicado y según su etiqueta. No mezcles limpiadores ni improvises concentraciones. Respetá el enjuague y el tiempo de secado que correspondan antes de devolverle el recipiente a la mascota.</p><p>Si hay alimento crudo en la casa, manejalo con cuidados adicionales y consultá con tu veterinario. Evitá que utensilios o superficies que tocaron ese alimento entren en contacto con comida humana. Después de lavar, higienizá la superficie de trabajo y lavate las manos. Si el bowl es apto para lavavajillas, usalo según las instrucciones; no todos los plásticos, accesorios de goma o piezas de una fuente lo son.</p>"
+      },
+      {
+        "id": "paso-reemplazar",
+        "title": "Cuándo conviene cambiar el bowl en vez de insistir",
+        "html": "<p>Si hay una rajadura, borde roto, óxido o surcos que no se limpian bien, no alcanza con pasarle más detergente. Revisá si el recipiente sigue siendo apto o reemplazalo por uno íntegro, estable y fácil de lavar. Que sea de un material específico no lo exime de higiene: mirá el estado, las uniones, la base y el acceso a los rincones.</p><p>Si pasa seguido que el bowl queda húmedo y lo necesitás enseguida, un segundo recipiente limpio puede quitarte presión. Sirve también si la fuente está en mantenimiento. No necesitás equipar toda la cocina: identificá qué parte de la rutina no estás pudiendo hacer y cambiá solo eso.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Con agua sola alcanza para el bebedero?",
+        "a": "No es la mejor rutina. El enjuague retira partículas sueltas, pero también importa fregar con agua y detergente, y después enjuagar completamente."
+      },
+      {
+        "q": "¿Puedo usar el lavavajillas?",
+        "a": "Sí, si el fabricante indica que el bowl o la pieza son aptos. Separá las piezas eléctricas de la fuente y seguí las indicaciones del manual; si no estás seguro, no improvises."
+      },
+      {
+        "q": "¿Sirve reemplazar solo el agua sin lavar el bowl?",
+        "a": "Es mejor que dejar agua sucia, pero no sustituye el lavado. Si el recipiente se ensucia con frecuencia, revisá dónde está y si recibe pelo, tierra o restos de comida."
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Base para comederos",
+        "why": "Idea de catálogo para contener salpicaduras; necesitaría una superficie fácil de lavar y secar. No disponible para compra.",
+        "filter": "comida",
+        "pet": "",
+        "filterPet": ""
+      }
+    ],
+    "sources": [
+      {
+        "label": "CDC · Cleaning and Disinfecting Pet Supplies",
+        "url": "https://www.cdc.gov/healthy-pets/about/cleaning-and-disinfecting-pet-supplies.html",
+        "note": "Explica frecuencias por utensilio, pasos de limpieza y cuándo separar desinfección de lavado."
+      },
+      {
+        "label": "FDA · Proper Storage of Pet Food & Treats",
+        "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/proper-storage-pet-food-treats",
+        "note": "Recomienda lavar y secar comederos y utensilios de servir después de cada uso, además de conservar adecuadamente el alimento."
+      }
+    ],
+    "imageAlt": "Manos lavando un bowl metálico con esponja en la pileta.",
+    "filterPet": "",
+    "wordCount": 765
+  },
+  {
+    "category": "Comida y agua",
+    "primaryFilter": "comida",
+    "slug": "organizar-rincon-comida-mascota",
+    "title": "Cómo organizar el rincón de comida de tu mascota sin llenar la casa de accesorios",
+    "description": "Armá una estación de comida fácil de usar, lavar y compartir. Incluye decisiones para espacios chicos, casas con varias mascotas y pisos delicados.",
+    "eyebrow": "RUTINAS DE CASA",
+    "pet": "",
+    "sections": [
+      {
+        "id": "paso-ubicacion",
+        "title": "Primero probá el lugar, después pensá en los accesorios",
+        "html": "<p>El mejor rincón no siempre es el que queda más lindo en una foto. Tiene que poder usarlo tu mascota y tenés que poder limpiarlo sin mover media casa. Hacé una prueba con lo que ya tenés: poné el plato vacío en el lugar que estás considerando, abrí la puerta cercana, caminá con una bolsa y simulá llevar el recipiente a lavar. Si lo pateás sin querer, si tapa un cajón o si queda en el paso de todos, conviene buscar otro punto.</p><p>Elegí un piso parejo y un acceso que no obligue al animal a pasar entre piernas o detrás de una puerta. Revisá cuánta luz y sol directo recibe y qué pasa cuando la casa se llena. Una estación pegada a la heladera puede resultar práctica para vos, pero no necesariamente cómoda si hay ruido o movimiento todo el día.</p>"
+      },
+      {
+        "id": "paso-capas",
+        "title": "Armalo en tres capas: plato, piso y guardado",
+        "html": "<ol><li><strong>Plato.</strong> Usá un recipiente firme, con borde en buen estado y espacio de sobra para que tu mascota se acerque. Antes de cambiar el plato, observá si lo mueve o si solo se vuelca por dónde quedó puesto.</li><li><strong>Piso.</strong> Si hay salpicaduras, probá una base lavable que cubra el área donde caen gotas, sin formar un borde con el que tropiecen. Levantala para verificar si junta agua por debajo. Sobre madera, no alcanza con que se vea seco por arriba.</li><li><strong>Guardado.</strong> Mantené el alimento según las indicaciones del fabricante, fuera del alcance de las mascotas. Si usás un contenedor, conservar el envase original dentro facilita mantener a mano el lote y el vencimiento. No rellenes encima de restos viejos: terminá y limpiá antes.</li></ol>"
+      },
+      {
+        "id": "paso-compartir",
+        "title": "Si conviven varios animales, organizá el acceso, no solo la cantidad de platos",
+        "html": "<p>Dos bowls en una sola bandeja son fáciles de acomodar, pero no sirven si uno de los animales se adueña del paso. En casas con perros y gatos, probá estaciones de comida independientes y puntos de agua que no obliguen a cruzar el lugar donde come el otro. Para gatos, distribuí recursos en distintos lugares y mantené el agua con opciones aparte de comida y litera. No pongas un plato alto solo por separar especies si eso exige un salto difícil o deja al gato sin escape.</p><p>En un ambiente chico podés alternar espacios durante las comidas sin quitar agua disponible. Si un perro necesita comer con tranquilidad, hacé la prueba con distancia o una separación segura. No uses esta reorganización para alterar la dieta o la frecuencia indicada por el veterinario. Si aparecen gruñidos, control del espacio o intentos de mordida, no intervengas con la mano entre platos: pedí orientación antes de seguir probando.</p>"
+      },
+      {
+        "id": "paso-escenarios",
+        "title": "Resolvé lo que pasa en tu casa, no lo que dice la foto del catálogo",
+        "html": "<ul><li><strong>Monoambiente:</strong> probá un rincón lateral del mueble, con paso libre. Dejá el alimento guardado aparte si junto al plato queda expuesto a calor, sol o humedad.</li><li><strong>Comedero que patina:</strong> verificá primero que el bowl esté entero y que el piso esté seco. Una base con buen agarre puede servir, pero levantala luego de comer y revisá si retuvo humedad.</li><li><strong>Se reparte alimento húmedo:</strong> armá un recorrido corto desde donde servís hasta donde lavás. No dejes la cuchara usada en el envase limpio ni guardes comida servida siguiendo reglas inventadas: mirá las instrucciones del producto.</li><li><strong>Conviven chicos y mascotas:</strong> despejá el paso y evitá usar el rincón como lugar de juego. Los niños no deberían tocar el plato ni molestar al animal mientras come.</li></ul>"
+      },
+      {
+        "id": "paso-evaluar",
+        "title": "Probalo varios días y medí si te simplifica la rutina",
+        "html": "<p>Hacé una foto del rincón cuando está limpio para tener una referencia, y volvé a mirarlo justo después de una comida normal. Fijate dónde aparecen migas, agua y marcas de patas. Si te sigue llevando demasiado tiempo limpiar o si una mascota espera a que la otra se retire, no agregues otro accesorio por reflejo. Cambiá una cosa: distancia entre platos, ubicación de la base o recorrido para lavar.</p><p>El resultado buscado es simple: que cada animal pueda acercarse y salir tranquilo, y que vos puedas mantener el lugar en condiciones sin generar más trabajo. Si eso ya ocurre con un bowl y un trapo dedicado, no hay nada que completar. Si después aparece una necesidad concreta, recién ahí tiene sentido comparar medidas o materiales.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Hace falta poner comida y agua en el mismo rincón?",
+        "a": "No. Una zona compacta puede funcionar, pero separarlas ayuda cuando hay competencia, cuando se salpica el alimento o cuando un gato prefiere otro punto de agua."
+      },
+      {
+        "q": "¿Vale la pena poner el plato elevado?",
+        "a": "La altura por sí sola no mejora un rincón. Priorizá estabilidad y acceso cómodo. Si tu mascota tiene una indicación de altura o postura, guiáte por lo que haya indicado su veterinario."
+      },
+      {
+        "q": "¿Puedo usar una alfombra de tela debajo de los bowls?",
+        "a": "Podés si te resulta fácil lavarla, secarla y levantarla para revisar el piso. Si queda húmeda o se desplaza, una superficie lavable y más firme puede ser más práctica."
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Base para comederos",
+        "why": "Concepto de Firulete para el problema de las salpicaduras y el apoyo del plato. Revisar medidas, material y facilidad de lavado antes de considerarlo; hoy no está a la venta.",
+        "filter": "comida",
+        "pet": "",
+        "filterPet": ""
+      }
+    ],
+    "sources": [
+      {
+        "label": "AAFP e ISFM · Feline Environmental Needs Guidelines",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11383066/",
+        "note": "Justifica distribuir recursos felinos y observar acceso en hogares con más de un animal."
+      },
+      {
+        "label": "FDA · Proper Storage of Pet Food & Treats",
+        "url": "https://www.fda.gov/animal-veterinary/animal-health-literacy/proper-storage-pet-food-treats",
+        "note": "Aporta recomendaciones de conservación, almacenamiento en envase original y cuidado de platos y utensilios."
+      }
+    ],
+    "imageAlt": "Bebedero y comedero sobre una base lavable contra una pared.",
+    "filterPet": "",
+    "wordCount": 782
+  }
+]

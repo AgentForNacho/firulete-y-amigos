@@ -1,0 +1,31 @@
+---
+const {library}=Astro.props;
+const root=import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const asset=(p:string)=>root+'assets/guias-r21/'+p;
+const cats=['Limpieza','Aseo','Comida y agua','Paseo','Descanso','Juego'];
+const groupIDs=['limpieza','aseo','comida','paseo','descanso','juego'];
+const featured=library.find((g:any)=>g.slug==='sacar-olor-cama-perro')||library[0];
+const petLabel=(p:string)=>p==='perro'?'Perros':p==='gato'?'Gatos':'Perros y gatos';
+const original=[
+ {title:'Cómo sacar pelos del sillón sin dañar la tela',image:'guia-pelo-r04.webp',path:'como-sacar-pelos-del-sillon',category:'Limpieza'},
+ {title:'Qué juguete elegir si tu perro está inquieto',image:'categoria-juego-r07.webp',path:'juguetes-para-perros-estres',category:'Juego'},
+ {title:'Cómo cuidar los dientes de tu perro',image:'categoria-higiene-r07.webp',path:'higiene-dental-perros',category:'Aseo'}
+];
+---
+<main class="fg-shell fg-index" id="principal">
+  <nav class="fg-breadcrumb" aria-label="Ubicación"><a href={root}>Inicio</a><span aria-hidden="true">/</span><span>Guías</span></nav>
+  <header class="fg-index-head">
+    <p class="fg-kicker"><span>Firulete en casa</span></p>
+    <h1>Guías para convivir<br />mejor.</h1>
+    <p>Ideas para cuidar a perros y gatos, elegir lo que les sirve y hacer más fácil la vida en casa.</p>
+    <nav class="fg-topicbar" aria-label="Explorar temas">{cats.map((c,i)=><a href={'#'+groupIDs[i]}>{c}</a>)}</nav>
+  </header>
+  {featured&&<section class="fg-feature" aria-labelledby="fgi-feature"><img src={asset(featured.slug+'.webp')} width="764" height="508" alt={featured.imageAlt} fetchpriority="high" /><div><p class="fg-kicker"><span>Para empezar</span></p><h2 id="fgi-feature">{featured.title}</h2><p>{featured.description}</p><a class="fg-button" href={root+'guias/'+featured.slug+'/'}>Leer la guía <span aria-hidden="true">→</span></a></div></section>}
+  <div class="fg-search" data-fg-search hidden><label for="fg-query">Buscá en las guías</label><input id="fg-query" type="search" placeholder="Pelos, arenero, paseo…" autocomplete="off" /><p data-fg-count role="status"></p></div>
+  {cats.map((cat,i)=><section class="fg-list" id={groupIDs[i]} data-fg-group aria-labelledby={'fgi-'+groupIDs[i]}><div class="fg-section-head"><h2 id={'fgi-'+groupIDs[i]}>{cat}</h2><span>{library.filter((r:any)=>r.category===cat).length} guías nuevas</span></div>
+    <div class="fg-grid">{library.filter((r:any)=>r.category===cat).map((r:any)=><a class="fg-card" data-fg-card={r.title+' '+r.description+' '+petLabel(r.pet)+' '+cat} href={root+'guias/'+r.slug+'/'}><img src={asset(r.slug+'.webp')} width="764" height="508" alt="" loading="lazy" decoding="async" /><div><span>{petLabel(r.pet)}</span><h3>{r.title}</h3><p>{r.description}</p></div></a>)}</div>
+  </section>)}
+  <section class="fg-list" id="primeras-guias" data-fg-group aria-labelledby="fg-orig"><div class="fg-section-head"><h2 id="fg-orig">También te puede servir</h2></div>
+    <div class="fg-grid">{original.map(r=><a class="fg-card" data-fg-card={r.title+' '+r.category} href={root+'guias/'+r.path+'/'}><img src={root+'assets/'+r.image} width="620" height="380" alt="" loading="lazy" decoding="async" /><div><span>{r.category}</span><h3>{r.title}</h3></div></a>)}</div>
+  </section>
+</main>

@@ -1,0 +1,64 @@
+---
+const {guide:g, library}=Astro.props;
+const root=import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const asset=(p:string)=>root+'assets/guias-r21/'+p;
+const filters:Record<string,string>={limpieza:'Limpieza',higiene:'Aseo',comida:'Comida y agua',paseo:'Paseo',descanso:'Descanso',juego:'Juego'};
+const petLabel=g.pet==='perro'?'Perros':g.pet==='gato'?'Gatos':'Perros y gatos';
+const toCatalog=(filter:string,pet?:string)=>root+'productos/?categoria='+encodeURIComponent(filter)+(pet?'&mascota='+encodeURIComponent(pet):'')+'#shop-resultados';
+const timing=Math.max(4,Math.ceil(g.wordCount/190));
+const matches=(other:any)=>Number(other.category===g.category)*3+Number(other.pet===g.pet)*2+Number(other.primaryFilter===g.primaryFilter);
+const related=library.filter((x:any)=>x.slug!==g.slug).sort((a:any,b:any)=>matches(b)-matches(a)).slice(0,3);
+---
+<main class="fg-shell fg-article" id="principal">
+  <nav class="fg-breadcrumb" aria-label="Ubicación"><a href={root}>Inicio</a><span aria-hidden="true">/</span><a href={root+'guias/'}>Guías</a><span aria-hidden="true">/</span><span>{g.category}</span></nav>
+  <header class="fg-hero">
+    <div>
+      <div class="fg-kicker"><span>{g.category}</span><span>{petLabel}</span></div>
+      <h1>{g.title}</h1>
+      <p class="fg-intro">{g.description}</p>
+      <p class="fg-byline">Equipo editorial Firulete <span aria-hidden="true">·</span> {timing} min de lectura</p>
+      <a class="fg-outline" href="#indice">Ver el índice <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure>
+      <img src={asset(g.slug+'.webp')} width="764" height="508" alt={g.imageAlt} fetchpriority="high" decoding="async" />
+      <figcaption>Imagen generada con IA para esta guía.</figcaption>
+    </figure>
+  </header>
+  <div class="fg-reading">
+    <nav class="fg-toc" id="indice" aria-label="Índice de la guía">
+      <p>En esta guía</p>
+      <ol>{g.sections.map((s:any)=><li><a href={'#'+s.id}>{s.title}</a></li>)}</ol>
+      <a class="fg-toc-extra" href="#recomendados">Productos e ideas</a>
+      <a class="fg-toc-extra" href="#preguntas">Preguntas frecuentes</a>
+    </nav>
+    <article class="fg-prose">
+      {g.sections.map((s:any,i:number)=>(
+        <section id={s.id} aria-labelledby={s.id+'-title'}>
+          <p class="fg-step" aria-hidden="true">{String(i+1).padStart(2,'0')}</p>
+          <h2 id={s.id+'-title'}>{s.title}</h2>
+          <Fragment set:html={s.html} />
+        </section>
+      ))}
+      <section class="fg-recs" id="recomendados" aria-labelledby="fg-recs-title">
+        <p class="fg-kicker"><span>Productos e ideas</span></p>
+        <h2 id="fg-recs-title">Qué te puede servir</h2>
+        <ul>{g.recommendations.map((r:any)=>(
+          <li><div><h3>{r.name}</h3><p>{r.why}</p></div><a class="fg-outline" href={toCatalog(r.filter,r.filterPet)}>Ver {filters[r.filter]} <span aria-hidden="true">→</span></a></li>
+        ))}</ul>
+        <a class="fg-button" href={toCatalog(g.primaryFilter,g.filterPet)}>Explorar productos de {filters[g.primaryFilter]} <span aria-hidden="true">→</span></a>
+        <p class="fg-micro">Catálogo de prueba. No hay stock, precios de venta ni pedidos habilitados.</p>
+      </section>
+      <section class="fg-faq" id="preguntas" aria-labelledby="fg-faq-title">
+        <h2 id="fg-faq-title">Preguntas frecuentes</h2>
+        <dl>{g.faqs.map((f:any)=><div><dt>{f.q}</dt><dd>{f.a}</dd></div>)}</dl>
+      </section>
+      <section class="fg-sources" id="fuentes" aria-labelledby="fg-sources-title">
+        <h2 id="fg-sources-title">Fuentes consultadas</h2>
+        <ul>{g.sources.map((x:any)=><li><a href={x.url}>{x.label}</a><p>{x.note}</p></li>)}</ul>
+      </section>
+    </article>
+  </div>
+  <section class="fg-related" aria-labelledby="fg-related-title"><div class="fg-section-head"><h2 id="fg-related-title">Seguí explorando</h2><a href={root+'guias/'}>Ver todas las guías <span aria-hidden="true">→</span></a></div>
+    <div class="fg-grid">{related.map((r:any)=><a class="fg-card" href={root+'guias/'+r.slug+'/'}><img src={asset(r.slug+'.webp')} width="764" height="508" alt="" loading="lazy" decoding="async" /><div><span>{r.category}</span><h3>{r.title}</h3></div></a>)}</div>
+  </section>
+</main>

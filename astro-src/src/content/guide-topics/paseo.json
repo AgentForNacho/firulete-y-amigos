@@ -1,0 +1,318 @@
+[
+  {
+    "slug": "que-llevar-paseo-largo-perro",
+    "title": "Qué llevar a un paseo largo con tu perro",
+    "description": "Armá un bolso chico, elegí una ruta con vuelta fácil y ajustá las pausas al perro que tenés al lado, no al mapa.",
+    "eyebrow": "GUÍA FIRULETE · PASEO",
+    "category": "Paseo",
+    "pet": "perro",
+    "primaryFilter": "paseo",
+    "sections": [
+      {
+        "id": "paso-antes-de-salir",
+        "title": "Elegí la vuelta antes de armar el bolso",
+        "html": "<p>Un paseo largo puede ser cruzar el barrio, pasar una tarde en una plaza o seguir un sendero. Lo que cambia no es solo la distancia: también importan la sombra, el piso, los cruces, el ruido y la posibilidad de volver antes. Si la ruta es nueva, elegí un recorrido de ida y vuelta por el mismo camino, con un primer lugar tranquilo para parar. Así podés medir cómo llega tu perro sin quedar comprometido con el tramo restante.</p><p>Confirmá si el lugar admite perros, qué reglas de correa tiene y dónde hay cestos. Si dependés de una canilla, revisá que esté habilitada y que el agua sea apta; si no podés confirmarlo, salí con agua propia. Si hay calor fuerte o mucha humedad, no conviertas el plan en una prueba de resistencia: cambiá la hora o la salida.</p>"
+      },
+      {
+        "id": "paso-kit",
+        "title": "El kit mínimo, en orden de uso",
+        "html": "<ul><li><strong>En el perro:</strong> correa en buen estado y collar o pretal que ya use con comodidad. Agregá una chapita con un número vigente; una foto reciente en el celular ayuda si se pierde.</li><li><strong>A mano:</strong> bolsas para recoger deposiciones, más una de repuesto. Guardalas en un bolsillo distinto del de las llaves para encontrar la primera sin soltar la correa.</li><li><strong>En el bolso:</strong> agua potable para los dos y un recipiente limpio. Una botella separada para tu perro te permite notar cuánto queda; llevá un margen para la vuelta.</li><li><strong>Para el regreso:</strong> celular cargado, tarjeta o efectivo y una forma realista de volver si alguno no puede seguir. En una zona sin señal, descargá el mapa antes de salir.</li></ul><p>Antes de abrir la puerta, probá el broche con la mano. Si traba, quedó torcido o ves costuras abiertas, usá otro equipo en buen estado. Una salida larga no es el mejor momento para estrenar un sistema que todavía no sabés ajustar.</p>"
+      },
+      {
+        "id": "paso-pausas",
+        "title": "No esperes a que pida una pausa",
+        "html": "<p>Usá puntos del recorrido para ofrecer descansos: antes de subir una pendiente, al llegar a una sombra o al terminar un tramo expuesto. Ofrecé agua sin obligarlo a tomar y aprovechá para mirar cómo recupera el ritmo, si apoya las cuatro patas igual y si vuelve a mostrar interés por olfatear. No hay una cantidad de agua ni una duración que sirvan para todos: importan el clima, la intensidad, el estado de salud y la costumbre de salir.</p><p>Si un perro que suele explorar se queda atrás, busca sombra repetidamente o cambia la forma de caminar, acortá el plan. Si jadea de forma desproporcionada, se desorienta, vomita o tiene dificultad para respirar, interrumpí la actividad y contactá una guardia veterinaria. No lo hagas caminar otra cuadra para llegar a un lugar más cómodo.</p>"
+      },
+      {
+        "id": "paso-escenarios",
+        "title": "Qué cambia según adónde vayan",
+        "html": "<ul><li><strong>Ciudad:</strong> elegí veredas con sombra y cruces sencillos. Al llegar a una plaza llena, buscá el borde en vez de atravesar el sector de perros sueltos. Si otro perro se acerca, hacé un arco para ganar distancia.</li><li><strong>Sendero:</strong> confirmá que admita mascotas, respetá su normativa y volvé con las bolsas usadas si no hay cestos. No dependas del arroyo ni de charcos como fuente de bebida. Dejá pasar antes a ciclistas o caballos desde un lugar seguro.</li><li><strong>Salida con transporte:</strong> verificá las condiciones del servicio de ida y de vuelta. Si es una excursión en auto, planificá paradas y no lo dejes adentro sin supervisión, ni siquiera por un trámite rápido.</li></ul><p>Si es la primera vez que van a un ambiente más exigente, probá un solo cambio: terreno, distancia o cantidad de estímulos. Una caminata corta en el lugar nuevo suele enseñar más que una larga improvisada.</p>"
+      },
+      {
+        "id": "paso-errores",
+        "title": "Tres olvidos que aparecen a mitad de camino",
+        "html": "<p><strong>Contar solo con la botella humana.</strong> Si el pico no funciona como recipiente, terminás desperdiciando agua o no podés ofrecerla sin complicarte. Probá el recipiente en casa y guardalo seco. <strong>Llevar bolsas sin saber cuántas quedan.</strong> Antes de cerrar el bolso, sacá una unos centímetros para confirmar que el rollo tiene resto y llevá alguna suelta. <strong>Planear kilómetros sin salida alternativa.</strong> Marcá un punto de retorno y un lugar donde puedan esperar sin sol ni tránsito. Si vas con otra persona, acuerden quién lleva la correa durante cada parada.</p><p>Cuando vuelvas, reponé las bolsas, vaciá la botella y dejá secar el equipo si se mojó. Preparar el próximo paseo cuando todavía recordás lo que faltó lleva menos tiempo que resolverlo después en la calle.</p>"
+      },
+      {
+        "id": "paso-si-la-vuelta-se-complica",
+        "title": "Dejá resuelta una vuelta que no salga según lo previsto",
+        "html": "<p>Antes de salir, definí si tenés alguien que pueda alcanzarte o una opción de traslado que realmente acepte a tu perro. Si caminás con alguien, dejen a mano ambos teléfonos y decidan quién se queda junto al perro si hace falta buscar ayuda. En un sendero, avisale a una persona por dónde pensás ir sin confiar solo en el mapa del celular. Si el perro ya tiene una indicación por edad, lesión o tratamiento, llevá el contacto del profesional y respetá sus límites. Un bolso completo ayuda; un recorrido fácil de abandonar ayuda todavía más.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Paseo largo significa caminar una hora?",
+        "a": "No. Lo largo depende de lo que tu perro hace habitualmente y del esfuerzo que le exige esa salida. Tomá su recorrido cómodo como referencia y ampliá de a poco, con una forma fácil de acortar."
+      },
+      {
+        "q": "¿Tengo que llevar comida?",
+        "a": "Para un paseo urbano no necesariamente. Si llevás premios, usá algo que ya tolera. Si la salida afecta el horario de una comida o medicación, respetá el plan que acordaste con su veterinario."
+      },
+      {
+        "q": "¿Qué hago si se gasta el agua antes de volver?",
+        "a": "Acortá y buscá un lugar con agua potable confirmada o donde puedas conseguirla. En lo posible, esperá bajo techo o a la sombra; no reemplaces la reserva con agua estancada."
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Organizador de paseo",
+        "why": "Puede servir para mantener las bolsas listas en el mismo bolsillo; el agua, la correa y el resto del equipo se revisan aparte.",
+        "filter": "paseo",
+        "pet": "perro",
+        "filterPet": "perro"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CDC · Viajar con mascotas",
+        "url": "https://www.cdc.gov/healthy-pets/travel/index.html",
+        "note": "Respalda la lista de agua, recipiente, correa y bolsas para salidas; sus recomendaciones sobre viajes no determinan reglas locales."
+      },
+      {
+        "label": "National Park Service · Senderismo con mascotas",
+        "url": "https://www.nps.gov/articles/000/idkt_pets.htm",
+        "note": "Principios de manejo con correa, disposición de residuos y cuidado del entorno en senderos; verificá las reglas locales."
+      }
+    ],
+    "imageAlt": "Una persona guarda agua y accesorios de paseo junto a su perro.",
+    "filterPet": "perro",
+    "wordCount": 918
+  },
+  {
+    "slug": "pasear-perro-con-calor-ciudad",
+    "title": "Cómo pasear a tu perro con calor en la ciudad",
+    "description": "Elegí la hora y el piso, adaptá la vuelta y reconocé cuándo el jadeo deja de ser normal.",
+    "eyebrow": "GUÍA FIRULETE · PASEO",
+    "category": "Paseo",
+    "pet": "perro",
+    "primaryFilter": "paseo",
+    "sections": [
+      {
+        "id": "paso-reprogramar",
+        "title": "Decidí si conviene salir antes de buscar la correa",
+        "html": "<p>En una ciudad el pronóstico cuenta la temperatura del aire, no lo caliente que está la vereda al sol. Mirá también humedad, nubosidad, sombra real y brisa. Si el mediodía está pesado y la tarde sigue acumulando calor, dejá el paseo recreativo para otro momento. La madrugada o primera hora de la mañana suelen dar más margen; al anochecer, comprobá cómo quedó el piso antes de confiarte. Una salida breve para hacer sus necesidades no obliga a mantener la vuelta habitual.</p><p>No uses un número de temperatura como permiso automático. Un perro mayor, de hocico corto, con sobrepeso o con una enfermedad respiratoria o cardíaca puede necesitar más precaución. Si tu perro tiene alguna condición, consultá a su veterinario por un plan personalizado; eso vale incluso si con otros perros el mismo horario te funciona bien.</p>"
+      },
+      {
+        "id": "paso-piso",
+        "title": "Miralo a la altura de sus patas",
+        "html": "<p>En la puerta, compará el tramo sombreado con el que recibe sol. El asfalto oscuro y otras superficies expuestas pueden estar mucho más calientes que el aire. Si al tocar el piso con la mano resulta claramente incómodo, descartá ese tramo. Que el piso se tolere al tacto no certifica que la caminata sea segura: también cuentan el calor ambiental, la humedad y cuánto tiempo estarán afuera.</p><ul><li><strong>Edificio sin sombra al salir:</strong> elegí el tramo más corto hacia un lugar protegido y volvé si el camino seguro no existe.</li><li><strong>Plaza con pasto pero cruces al sol:</strong> comprobá cómo llegar y regresar; no vale contar solo la sombra del destino.</li><li><strong>Humedad alta después de llover:</strong> aunque haya bajado el sol, posponé ejercicio intenso y observá al perro, no solo la cifra del celular.</li></ul>"
+      },
+      {
+        "id": "paso-durante",
+        "title": "Adaptá el ritmo y dejá margen para volver",
+        "html": "<p>Elegí una vuelta conocida y fácil de cortar. Caminá tranquilo, sin perseguir el ritmo de tu propio entrenamiento. Evitá corridas, juegos de pelota repetidos y tramos extensos de sol. Llevá agua potable y un recipiente; ofrecé oportunidades para tomar a la sombra antes de que parezca agotado. No lo obligues a beber ni uses el agua como excusa para sostener una actividad que ya está costando.</p><p>Si busca sombra repetidamente, se queda atrás o jadea mucho más de lo que esperabas, cancelá la vuelta. Los perros pueden seguir intentando acompañarte aunque estén incómodos. Tampoco los dejes esperando en un auto: una ventanilla entreabierta no evita que se recaliente el interior. En un día extremo, mantené el ambiente interior fresco y separá las necesidades de higiene del ejercicio y el juego.</p>"
+      },
+      {
+        "id": "paso-urgencia",
+        "title": "Señales de alarma: cortá, enfriá y llamá",
+        "html": "<p>Jadeo muy intenso, babeo excesivo, dificultad para respirar, debilidad, tambaleo, desorientación, vómitos o colapso durante o después del calor requieren atención. <strong>El golpe de calor es una emergencia veterinaria:</strong> no esperes a que se le pase ni a medirle la temperatura para pedir ayuda.</p><ol><li>Frená el ejercicio y llevalo a sombra, ventilación o aire acondicionado sin obligarlo a seguir caminando.</li><li>Empezá a enfriarlo con agua fresca sobre el cuerpo, sin volcarle agua en la cara; generá corriente de aire si podés.</li><li>Llamá a una guardia veterinaria mientras organizás el traslado y seguí sus instrucciones. Mantené ventilado el vehículo y no le fuerces agua por boca.</li></ol><p>Aunque parezca mejorar, necesita evaluación profesional si sospechás un golpe de calor. Enfriar es el primer paso, no un reemplazo de la atención. Si una almohadilla se ve lastimada o lo notás rengueando tras tocar piso caliente, también consultá.</p>"
+      },
+      {
+        "id": "paso-plan-b",
+        "title": "Qué hacer cuando se pierde el horario fresco",
+        "html": "<p>En un día pesado no hace falta recuperar después todos los minutos de caminata. Si debe salir, hacé una salida de higiene en la franja y el lugar menos expuestos. Si queda en casa, podés hacer una búsqueda tranquila dentro de una habitación fresca con parte de su propia ración, o practicar señales simples por lapsos breves si está cómodo. Evitá agitarlo para cansarlo. Revisá que tenga agua disponible y un lugar ventilado donde retirarse.</p><p>Para no repetir la improvisación, dejá afuera del bolso solo lo que tenés que recordar al final: la botella fresca y el celular. Lo demás puede quedar preparado. Identificá, también en un día normal, una alternativa de vuelta corta y sombreada. Ese pequeño hábito pesa más que comprar un accesorio para forzar el paseo cuando las condiciones no dan.</p>"
+      },
+      {
+        "id": "paso-despues",
+        "title": "Volvé a un lugar fresco y observá la recuperación",
+        "html": "<p>Si la salida fue tranquila, al entrar ofrecé agua y dejalo reposar en un ambiente fresco; no lo lleves enseguida a un balcón que quedó al sol ni lo invites a perseguir un juguete apenas vuelve. Mirá si recupera su respiración habitual y si camina como siempre. Si el jadeo no baja o aparece cualquier señal de alarma, no atribuyas el cambio simplemente al cansancio. Volver a un ambiente fresco es parte de la prevención; ante síntomas compatibles con sobrecalentamiento, actuá de inmediato y pedí atención veterinaria en lugar de iniciar un período de espera.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Si está nublado ya es seguro?",
+        "a": "No. Puede seguir haciendo calor o haber humedad alta. Verificá el piso real, buscá sombra y evaluá al perro antes y durante la salida."
+      },
+      {
+        "q": "¿Los botines permiten pasear al mediodía?",
+        "a": "No convierten una salida calurosa en segura ni evitan el sobrecalentamiento general. Cambiá horario y recorrido antes que confiar en un accesorio; si los usa por indicación específica, seguí el consejo profesional."
+      },
+      {
+        "q": "¿Si mejora al enfriarlo puedo esperar en casa?",
+        "a": "No si sospechás golpe de calor. Consultá de urgencia aunque se vea mejor: los efectos no siempre son visibles al principio."
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Organizador de paseo",
+        "why": "Puede ayudar a dejar las bolsitas preparadas para una salida breve. No reemplaza agua, un recorrido fresco ni la decisión de posponer.",
+        "filter": "paseo",
+        "pet": "perro",
+        "filterPet": "perro"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cornell University · Seguridad canina durante el calor",
+        "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/summer-heat-safety-tips-dogs",
+        "note": "Factores de riesgo, horarios, agua, pavimento y primeros signos."
+      },
+      {
+        "label": "RSPCA · Golpe de calor en perros",
+        "url": "https://www.rspca.org.uk/adviceandwelfare/pets/dogs/health/heatstroke",
+        "note": "Reconocimiento y secuencia de actuación: interrumpir exposición, enfriar y conseguir atención veterinaria."
+      }
+    ],
+    "imageAlt": "Una persona y su perro caminan por una vereda arbolada a la sombra.",
+    "filterPet": "perro",
+    "wordCount": 868
+  },
+  {
+    "slug": "primer-paseo-perro-adoptado",
+    "title": "El primer paseo con un perro recién adoptado",
+    "description": "Prepará una salida previsible: cómo abrir la puerta, elegir el recorrido y saber cuándo volver sin forzarlo.",
+    "eyebrow": "GUÍA FIRULETE · ADOPCIÓN Y PASEO",
+    "category": "Paseo",
+    "pet": "perro",
+    "primaryFilter": "paseo",
+    "sections": [
+      {
+        "id": "paso-preguntas",
+        "title": "Antes del paseo, preguntale a quien ya lo conoce",
+        "html": "<p>Pedile al refugio o a la persona que lo cuidaba tres datos concretos: con qué equipo solía salir, qué situaciones lo asustan y cómo indica que necesita frenar. Preguntá también si tiene antecedentes de escape o si quedó alguna indicación veterinaria pendiente. Un perro puede caminar bien en su entorno anterior y comportarse distinto frente a ascensores, colectivos o motos en su nuevo barrio.</p><p>Confirmá la documentación sanitaria y si está en condiciones de hacer esa salida. Si es cachorro, no completó su esquema de vacunas o no conocés el historial, consultá a su veterinario cuáles lugares y superficies conviene evitar y cómo organizar la higiene. Actualizá la identificación y, si tiene microchip, hacé el cambio de datos en el registro correspondiente. La chapita con teléfono vigente sigue siendo útil aunque el perro tenga chip.</p>"
+      },
+      {
+        "id": "paso-puerta",
+        "title": "Prepará la parte difícil: la puerta",
+        "html": "<p>Poné la correa y revisá el equipo <strong>con la puerta todavía cerrada</strong>. Usá un collar o pretal que ajuste bien y que el perro conozca; si no sabés si podría zafarse al retroceder, pedile al refugio orientación antes de salir. Comprobá el cierre y que la correa no esté dañada. No estrenes varios elementos juntos ni pruebes un ajuste dudoso en el pasillo.</p><p>En un edificio esperá a que el hall o el ascensor estén libres. Si hay dos puertas, cerrá la primera antes de abrir la segunda cuando el lugar lo permita. Pedile a la familia que no salga en grupo ni lo llame desde la vereda. Si no quiere cruzar, no lo arrastres: practicá acercarse y alejarse del umbral desde adentro, con calma y espacio. Si no se logra resolver la higiene de manera segura, consultá al refugio o al veterinario.</p>"
+      },
+      {
+        "id": "paso-trayecto",
+        "title": "Hacé un recorrido que se pueda desarmar en cualquier momento",
+        "html": "<p>Elegí un horario tranquilo, una zona cercana y una forma fácil de volver. Para el primer día, alcanzar un punto cercano, olfatear y regresar puede ser suficiente. Repetir el mismo lugar al comienzo reduce sorpresas. No lo lleves a un canil, una feria, una avenida o una reunión de perros para que se acostumbre de golpe. Si necesita hacer sus necesidades, dale espacio y tiempo sin convertir ese momento en un examen.</p><ul><li><strong>Sale cómodo y olfatea:</strong> mantené la salida sencilla igual. Volvé antes de sumar otra novedad.</li><li><strong>Se frena al oír una moto:</strong> hacé distancia o regresá; no intentes convencerlo en el lugar del ruido.</li><li><strong>Se dirige a otro perro:</strong> cambiá de trayectoria antes de quedar frente a frente. Una aproximación no demuestra que quiera saludar.</li></ul>"
+      },
+      {
+        "id": "paso-senales",
+        "title": "Mirá los cambios, no una sola señal aislada",
+        "html": "<p>Prestá atención si el cuerpo se endurece, la cola se mete, intenta retroceder, fija la mirada, se agacha o deja de explorar. Una señal aislada no explica todo; buscá el conjunto y qué ocurrió justo antes. Si se altera, ganá distancia y buscá un lugar tranquilo. Recompensá una elección fácil, como mirarte o acompañarte hacia la vuelta, si acepta el alimento sin presión. No lo uses para atraerlo hacia algo que está tratando de evitar.</p><p>Si el miedo es intenso, no podés mantenerlo seguro o las salidas siempre terminan en tensión, pedí ayuda al refugio, a un veterinario o a un profesional de conducta que trabaje sin castigos. Si de golpe no apoya bien, respira raro o muestra dolor, no des por hecho que es miedo: consultá al veterinario.</p>"
+      },
+      {
+        "id": "paso-vuelta",
+        "title": "La segunda salida se decide después de la primera",
+        "html": "<p>Al volver, cerrá bien antes de soltarlo y dale acceso a agua y a un lugar tranquilo. No llenes la entrada de gente que quiere saludarlo. Anotá en dos líneas qué tramo salió bien, qué estímulo fue demasiado y cuánto tardó en recuperar la calma. Si vive con otros animales, poné cada rutina en marcha con separaciones seguras y seguí las indicaciones que les dieron al adoptar.</p><p>En las salidas siguientes, repetí primero lo más fácil. Si ya camina suelto de cuerpo en ese tramo, agregá una sola novedad: media cuadra, un horario distinto o un lugar con algo más de movimiento, pero no todo junto. Las guías de adaptación orientan; no son un cronograma que todos deben cumplir. Un retroceso no borra lo aprendido: repetí una versión más sencilla.</p>"
+      },
+      {
+        "id": "paso-con-otra-persona",
+        "title": "Si otra persona lo saca, acuerden el mismo criterio",
+        "html": "<p>Compartí por escrito el tramo tranquilo, el equipo que usa y la maniobra que evita un sobresalto en la puerta. Si una persona le permite explorar y otra lo lleva a paso rápido, es difícil saber qué le resulta tolerable. No hace falta caminar todos juntos: por ahora alcanza con que el resto conozca las señales de pausa y no improvise un encuentro. Antes de que alguien nuevo tome la correa, verificá que el perro esté cómodo con esa persona y que pueda manejarlo sin tironear. Postergá cambios de cuidador que no sean necesarios durante los primeros paseos.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Cuánto tiene que durar la primera vuelta?",
+        "a": "No hay un tiempo obligatorio. Puede terminar tras una salida de higiene si eso fue todo lo que toleró. Que vuelva tranquilo y que puedas repetirlo importa más que contar minutos."
+      },
+      {
+        "q": "¿Lo puedo soltar si en casa me sigue?",
+        "a": "No al principio en un espacio abierto. En un barrio nuevo puede sobresaltarse o no responder al llamado. Mantené la correa y respetá los lugares y condiciones habilitados."
+      },
+      {
+        "q": "¿Y si se esconde cuando agarro la correa?",
+        "a": "No lo saques del escondite a la fuerza. Bajá la presión y practicá con el equipo de a poco si podés hacerlo sin sobresaltos. Si no puede salir para hacer sus necesidades, pedí ayuda individual."
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Manta para su rincón",
+        "why": "Si ya tiene un sitio elegido y tranquilo, una manta puede definir el lugar para descansar al volver. No la uses para impedirle retirarse ni como reemplazo de espacio.",
+        "filter": "descanso",
+        "pet": "perro",
+        "filterPet": "perro"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Dogs Trust · Cómo ayudar a un perro adoptado a adaptarse",
+        "url": "https://www.dogstrust.org.uk/dog-advice/life-with-your-dog/at-home/settle-rescue-dog",
+        "note": "Observación individual, ambiente sin presión, paseos iniciales breves y previsibles, identificación y apoyo profesional."
+      },
+      {
+        "label": "San Francisco SPCA · Guía de adaptación 3-3-3",
+        "url": "https://www.sfspca.org/blog/3-3-3-guideline/",
+        "note": "La transición es gradual y no sigue un calendario obligatorio; promueve rutinas, refuerzo positivo y un espacio seguro."
+      }
+    ],
+    "imageAlt": "Un perro con arnés se detiene a olfatear junto a su acompañante.",
+    "filterPet": "perro",
+    "wordCount": 878
+  },
+  {
+    "slug": "ordenar-correa-bolsas-entrada",
+    "title": "Cómo ordenar la correa y las bolsas en la entrada",
+    "description": "Armá una estación que se use de verdad, aunque vivas en un departamento chico o varias personas saquen al perro.",
+    "eyebrow": "GUÍA FIRULETE · RUTINAS DE PASEO",
+    "category": "Paseo",
+    "pet": "perro",
+    "primaryFilter": "paseo",
+    "sections": [
+      {
+        "id": "paso-lugar",
+        "title": "Observá una salida real antes de ordenar",
+        "html": "<p>Probá salir como cualquier día y anotá dónde se rompe la secuencia: encontrás la correa pero no la chapita, el rollo está vacío o alguien dejó el pretal húmedo dentro de un bolso. La estación sirve si resuelve ese punto, no si la entrada parece de revista. Agrupá lo que usás con frecuencia en un lugar cercano a la puerta, pero que no quede en el paso, junto a la bisagra ni en el lugar donde el perro se lanza al escuchar el timbre.</p><p>Para verificar el lugar, abrí la puerta y simulá sacar todo con una sola mano. Si tenés que cambiar la bolsa del trabajo de lugar o abrir dos cajones, simplificá. Asegurate de poder acceder al equipo con la puerta cerrada. Si los chicos o el perro alcanzan las bolsitas, poné el repuesto en un recipiente cerrado fuera de su alcance.</p>"
+      },
+      {
+        "id": "paso-tres-zonas",
+        "title": "Separá lo que sale, el repuesto y lo que vuelve mojado",
+        "html": "<ol><li><strong>Lo que sale:</strong> colgá la correa y el pretal de uso habitual en un punto visible y firme, o ponelos en una caja abierta. Guardá cerca el rollo activo y una bolsa suelta.</li><li><strong>Repuesto:</strong> poné los rollos cerrados en una caja o bolsa separada. Elegí un momento de reposición: cuando abras el último, anotá que falta, en vez de esperar a que se acabe en la calle.</li><li><strong>Lo húmedo:</strong> reservá una bandeja que puedas limpiar o un lugar donde cuelgue sin gotear sobre llaves, bolsas limpias o toallas. Guardá el equipo recién cuando esté seco.</li></ol><p>No hacen falta accesorios nuevos para probar la idea: reutilizá un recipiente liviano, un gancho seguro o una bandeja que ya tengas. Evitá dejar correa y recipientes de agua junto a productos de limpieza sin cerrar. Si la estación termina siendo un buzón de objetos sueltos, dejá ahí solo lo que usás para salir.</p>"
+      },
+      {
+        "id": "paso-salida",
+        "title": "Una revisión corta antes de abrir",
+        "html": "<p>Hacé la comprobación en el mismo orden: equipo colocado, broche cerrado, bolsas y llaves. Si el trayecto es largo, sumá agua y un recipiente limpio. Mirá la correa por ambos lados: un gancho que no cierra, una unión floja o una costura gastada no se arreglan cambiando de bolsillo. Retirá ese equipo del de uso diario para que otra persona no lo elija por error.</p><p>Si dos personas se reparten las salidas, acuerden qué señal significa que faltan bolsas. Por ejemplo, dejá el rollo vacío dado vuelta sobre la bandeja hasta reponerlo, o avisá en el chat familiar si no hay repuesto. Si viven con dos perros, identificá pretales y correas por nombre o por color y comprobá el ajuste del que corresponde, aunque se parezcan.</p>"
+      },
+      {
+        "id": "paso-escenarios",
+        "title": "Adaptaciones para un pasillo chico o una casa movida",
+        "html": "<ul><li><strong>Alquilás y no querés perforar:</strong> usá un recipiente estable dentro de un mueble de entrada. Si elegís un soporte adhesivo, verificá tanto la superficie como la carga indicada y evitá que quede sobre algo frágil.</li><li><strong>Hay humedad o lluvia:</strong> prepará un lugar de secado lejos del piso resbaladizo. No metas un pretal embarrado con las bolsas de repuesto.</li><li><strong>El perro se altera con el ruido de la correa:</strong> prepará los objetos sin abrir la puerta y hacé una pausa antes de salir. No cuelgues elementos tintineantes a la altura de su descanso.</li><li><strong>El paseo empieza desde otro lugar:</strong> repasá antes quién tiene el equipo. Si lo lleva un paseador autorizado, acordá dónde lo devuelve y cómo avisa si encuentra desgaste.</li></ul>"
+      },
+      {
+        "id": "paso-regreso",
+        "title": "Cerrá el circuito al volver",
+        "html": "<p>Volvé a guardar solo lo limpio y seco. Descartá las bolsas usadas correctamente según las reglas del lugar y lavate las manos después de manipular residuos. Si usaste un recipiente portátil con agua, vacialo y enjuagalo siguiendo sus indicaciones, y dejalo secar antes de cerrarlo. Guardar el equipo listo reduce discusiones del tipo «yo pensé que vos habías repuesto el rollo».</p><p>Después de una semana, hacete dos preguntas: ¿encontraste la primera bolsa sin revolver el bolso? ¿otra persona pudo usar la estación sin explicación? Si alguna respuesta es no, cambiá solo ese detalle. Un sistema básico que se mantiene gana frente a cinco cajas etiquetadas que nadie usa. El mínimo puede ser un punto para colgar, un repuesto protegido y un lugar separado para secar.</p>"
+      },
+      {
+        "id": "paso-trampas",
+        "title": "No conviertas el rincón en un cajón de todo",
+        "html": "<p>Es tentador sumar premios, juguetes, herramientas de aseo y papeles ahí mismo. Pero si el rollo queda enterrado debajo de lo que usás una vez por mes, la estación falla en su tarea. Separá, por ejemplo, un bolsito de paseo largo que se arma cuando hace falta del equipo que usás cada mañana. Si guardás premios, usá un recipiente cerrado, lejos del hocico y de productos de limpieza, y seguí las instrucciones de conservación. Dejá a la vista solo lo que esperás encontrar en una salida que empieza con el ascensor abierto y alguien preguntando si llevaste las llaves.</p>"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "¿Conviene enganchar siempre el rollo a la correa?",
+        "a": "Puede funcionar si no molesta, no golpea al perro y podés sacar una bolsa sin enredarte. Probá primero dentro de casa; un bolsillo fijo también cumple."
+      },
+      {
+        "q": "¿Cuántas bolsas debería dejar listas?",
+        "a": "Depende del recorrido y de cuántos perros salen. Llevá las que esperás usar más un pequeño margen y comprobá que el rollo no esté al final."
+      },
+      {
+        "q": "¿Puedo dejar el equipo en el pasillo común del edificio?",
+        "a": "Mejor dentro de tu casa: queda más protegido y despejás una zona de circulación. Si usás espacios comunes, respetá el reglamento del edificio y no obstaculices pasos o puertas."
+      }
+    ],
+    "recommendations": [
+      {
+        "name": "Organizador de paseo",
+        "why": "Puede servir como punto fijo para bolsas limpias o para salir con lo esencial, siempre fuera del alcance del perro cuando no se usa.",
+        "filter": "paseo",
+        "pet": "perro",
+        "filterPet": "perro"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CDC · Cuidados de higiene y seguridad con perros",
+        "url": "https://www.cdc.gov/healthy-pets/about/dogs.html",
+        "note": "Recogida y disposición de deposiciones, lavado de manos y uso responsable de la correa en público."
+      },
+      {
+        "label": "National Park Service · Programa B.A.R.K. Ranger",
+        "url": "https://home.nps.gov/articles/000/bark-ranger-program.htm",
+        "note": "Recordatorio práctico de preparar bolsas, correa y agua; las reglas de parques citadas no sustituyen normas locales."
+      }
+    ],
+    "imageAlt": "Correa y dispensador de bolsas colgados cerca de la puerta de entrada.",
+    "filterPet": "perro",
+    "wordCount": 867
+  }
+]
