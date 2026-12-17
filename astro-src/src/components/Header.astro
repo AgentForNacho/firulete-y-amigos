@@ -1,0 +1,28 @@
+---
+const root = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const current = Astro.props.route || '';
+const entries = [
+ ['Perros','productos/?mascota=perro'],
+ ['Gatos','productos/?mascota=gato'],
+ ['Productos','productos/'],
+ ['Guías','guias/'],
+ ['La casa Firulete','#rutinas']
+];
+---
+<a class="fr-skip" href="#principal">Saltar al contenido</a>
+<div class="fr-notice">Firulete y Amigos <span aria-hidden="true">·</span> Tienda en preparación</div>
+<header class="fr-header store-header" id="inicio">
+  <div class="fr-top">
+    <a class="fr-brand" href={root} aria-label="Firulete y Amigos, inicio"><img src={root+'assets/mismo-techo.svg'} width="42" height="42" alt="" /><span>Firulete <i>y Amigos</i></span></a>
+    <form class="fr-search" role="search" action={root+'productos/'} method="get">
+      <label class="fr-hidden" for="fr-q">Buscar productos</label>
+      <input id="fr-q" name="q" type="search" maxlength="100" placeholder="Buscá: quitapelos, mantas, juguetes…" />
+      <button type="submit" aria-label="Buscar productos"><img src={root+'assets/bootstrap-icons/search.svg'} alt="" width="21" height="21" /></button>
+    </form>
+    <a class="fr-cart" href={root+'carrito/'} aria-label="Carrito de prueba"><img src={root+'assets/bootstrap-icons/cart3.svg'} alt="" width="21" height="21" /><span class="fr-cart-count" data-fr-count hidden></span></a>
+  </div>
+  <div class="fr-band"><nav class="fr-nav" aria-label="Principal">
+    {entries.map(([label,href])=><a href={root+href} aria-current={(href==='productos/'&&current==='productos')||(href==='guias/'&&current.startsWith('guias'))?'page':undefined}>{label}</a>)}
+    <a class="fr-help-link" href={root+'ayuda/'} aria-current={current==='ayuda'?'page':undefined}>Ayuda</a>
+  </nav></div>
+</header>
