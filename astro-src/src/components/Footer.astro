@@ -1,0 +1,19 @@
+---
+const root=import.meta.env.BASE_URL.replace(/\/?$/, '/');
+---
+<footer class="site-footer" aria-label="Información de Firulete">
+  <div class="shell footer-lead">
+    <div><p class="label"><span></span> BAJO EL MISMO TECHO</p><h2>La vida con ellos <em>es mejor.</em></h2></div>
+    <a class="footer-cta" href={root+'guias/'}>Explorá las guías <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="shell footer-main">
+    <div class="footer-identity">
+      <a href={root+''} aria-label="Firulete y Amigos, inicio"><img src={root+'assets/mismo-techo.svg'} width="54" height="54" alt="" /><strong>Firulete <i>y Amigos</i></strong></a>
+      <p>Ideas para compartir la casa con perros y gatos, del sillón al paseo.</p>
+    </div>
+    <nav aria-label="Por mascota"><h3>Por mascota</h3><a href={root+'productos/?mascota=perro'}>Perros</a><a href={root+'productos/?mascota=gato'}>Gatos</a><a href={root+'#categorias'}>Ver categorías</a></nav>
+    <nav aria-label="Mundo Firulete"><h3>Mundo Firulete</h3><a href={root+'la-casa-firulete/'}>Sobre nosotros</a><a href={root+'#rutinas'}>La casa interactiva</a><a href={root+'guias/'}>Guías destacadas</a><a href={root+'guias/como-sacar-pelos-del-sillon/'}>Guía de tapizados</a></nav>
+    <nav aria-label="Ayuda"><h3>Ayuda</h3><a href={root+'ayuda/'}>Preguntas frecuentes</a><a href={root+'ayuda/#compras'}>Compras y pagos</a><a href={root+'envios-y-cambios/'}>Envíos y cambios</a><a href={root+'privacidad/'}>Privacidad</a></nav>
+  </div>
+  <div class="shell footer-bottom"><p><span class="footer-dot"></span>Tienda en preparación. Aún no tomamos pedidos.</p><a href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a></div>
+</footer>

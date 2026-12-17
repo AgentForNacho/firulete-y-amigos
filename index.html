@@ -10,10 +10,10 @@
 <link rel="stylesheet" href="tienda-r03.css">
 <link rel="stylesheet" href="editorial-r04b.css">
 <link rel="stylesheet" href="inicio-r07.css">
-<script defer src="casa-r07.js"></script>
+<script defer src="casa-r20.js"></script>
 <link rel="stylesheet" href="portada-r06.css">
 <script defer src="inicio-r17.js"></script>
-<link rel="stylesheet" href="fr-commerce-r19.css"><link rel="stylesheet" href="/firulete-y-amigos/astro-shared-r08.css"><script defer src="/firulete-y-amigos/astro-shared-r08.js"></script></head><body><a class="fr-skip" href="#principal">Saltar al contenido</a><header class="fr-header store-header" id="inicio"><div class="fr-top"><a class="fr-brand" href="/firulete-y-amigos/" aria-label="Firulete y Amigos, inicio"><img src="/firulete-y-amigos/assets/mismo-techo.svg" width="42" height="42" alt=""><span>Firulete <i>y Amigos</i></span></a><form class="fr-search" role="search" action="/firulete-y-amigos/productos/" method="get"><label class="fr-hidden" for="fr-q">Buscar productos</label><input id="fr-q" name="q" type="search" maxlength="100" placeholder="Buscá: quitapelos, mantas, juguetes…"><button type="submit" aria-label="Buscar productos"><img src="/firulete-y-amigos/assets/bootstrap-icons/search.svg" alt="" width="21" height="21"></button></form><a class="fr-cart" href="/firulete-y-amigos/carrito/" aria-label="Carrito de prueba"><img src="/firulete-y-amigos/assets/bootstrap-icons/cart3.svg" alt="" width="21" height="21"><span class="fr-cart-count" data-fr-count hidden></span></a></div><div class="fr-band"><nav class="fr-nav" aria-label="Principal"><a href="/firulete-y-amigos/productos/?mascota=perro">Perros</a><a href="/firulete-y-amigos/productos/?mascota=gato">Gatos</a><a href="/firulete-y-amigos/productos/">Productos</a><a href="/firulete-y-amigos/guias/">Guías</a><a href="/firulete-y-amigos/#rutinas">La casa Firulete</a><a class="fr-help-link" href="/firulete-y-amigos/ayuda/">Ayuda</a></nav></div></header><main class="store" id="principal">
+<link rel="stylesheet" href="fr-commerce-r20.css"><link rel="stylesheet" href="/firulete-y-amigos/astro-shared-r08.css"><link rel="stylesheet" href="/firulete-y-amigos/fr-footer-r20.css"><script defer src="/firulete-y-amigos/astro-shared-r08.js"></script></head><body><a class="fr-skip" href="#principal">Saltar al contenido</a><header class="fr-header store-header" id="inicio"><div class="fr-top"><a class="fr-brand" href="/firulete-y-amigos/" aria-label="Firulete y Amigos, inicio"><img src="/firulete-y-amigos/assets/mismo-techo.svg" width="42" height="42" alt=""><span>Firulete <i>y Amigos</i></span></a><form class="fr-search" role="search" action="/firulete-y-amigos/productos/" method="get"><label class="fr-hidden" for="fr-q">Buscar productos</label><input id="fr-q" name="q" type="search" maxlength="100" placeholder="Buscá: quitapelos, mantas, juguetes…"><button type="submit" aria-label="Buscar productos"><img src="/firulete-y-amigos/assets/bootstrap-icons/search.svg" alt="" width="21" height="21"></button></form><a class="fr-cart" href="/firulete-y-amigos/carrito/" aria-label="Carrito de prueba"><img src="/firulete-y-amigos/assets/bootstrap-icons/cart3.svg" alt="" width="21" height="21"><span class="fr-cart-count" data-fr-count hidden></span></a></div><div class="fr-band"><nav class="fr-nav" aria-label="Principal"><a href="/firulete-y-amigos/" aria-current="page">Inicio</a><a href="/firulete-y-amigos/productos/">Productos</a><a href="/firulete-y-amigos/guias/">Guías</a><a href="/firulete-y-amigos/la-casa-firulete/">La Casa Firulete</a></nav></div></header><main class="store" id="principal">
   <div class="fr-front">
   <section class="hero-wide" aria-labelledby="titulo">
     <picture class="hero-wide__photo">
@@ -67,7 +67,8 @@
   </section>
   <section id="rutinas" class="house shell shelf-house" aria-labelledby="casa-titulo" data-active="sillon">
     <div class="shelf-title"><div><p class="label">EL MUNDO FIRULETE</p><p class="sub-heading">Una casa para recorrer.</p></div><p>Recorré la escena y encontrá cinco ideas para la casa y el paseo.</p></div>
-    <div class="scene-head"><h2 id="casa-titulo">Una casa, tres momentos</h2><span aria-hidden="true">01 — 05</span></div>
+    <div class="fr-house-track"><div class="fr-house-stage">
+    <div class="scene-head"><h2 id="casa-titulo">Una casa, cinco momentos</h2><span aria-hidden="true">01 — 05</span></div>
     <div class="scene">
       <picture>
         <source type="image/webp" srcset="assets/casa-editorial-800.webp 800w, assets/casa-editorial-1536.webp 1536w" sizes="(max-width: 700px) 96vw, 92vw">
@@ -99,6 +100,7 @@
          <article class="story" data-story="manta"><p class="label">05 / LA MANTA</p><h3>Su lugar en el sillón</h3><p>Una manta lavable en su rincón favorito te ayuda a cuidar el tapizado.</p></article>
        </div>
     </div>
+    </div></div>
   </section>
   <section class="store-section shelf fr-blog" id="destacados" aria-labelledby="destacados-titulo">
     <div class="shell">
@@ -107,9 +109,9 @@
       
       <div class="carousel-tools" aria-label="Mover guías"><button type="button" data-carousel="-1" aria-label="Ver guía anterior">←</button><button type="button" data-carousel="1" aria-label="Ver guía siguiente">→</button></div>
       <div class="items guide-cards" id="guia-carrusel" aria-label="Guías destacadas">
-        <a class="item guide-card" data-tags="perro gato limpieza pelos tapizado sillón sofá alfombra" href="guias/como-sacar-pelos-del-sillon/"><img src="assets/guia-pelo-r04.webp" alt="" loading="lazy" width="620" height="620"><span class="fr-guide-tags"><span>Hogar</span><span>Limpieza de telas</span></span><strong>Cómo sacar pelos del sillón sin dañar la tela</strong><span class="fr-guide-overlay" aria-hidden="true">Leer la guía →</span></a>
-        <a class="item guide-card" data-tags="perro perros juguete juguetes juego estrés ansiedad aburrimiento enriquecimiento" href="guias/juguetes-para-perros-estres/"><img src="assets/categoria-juego-r07.webp" alt="" loading="lazy" width="450" height="450"><span class="fr-guide-tags"><span>Perros</span><span>Juego</span></span><strong>Qué juguete elegir si tu perro está inquieto</strong><span class="fr-guide-overlay" aria-hidden="true">Leer la guía →</span></a>
-        <a class="item guide-card" data-tags="perro perros dental encías dientes boca cepillado higiene dentadura" href="guias/higiene-dental-perros/"><img src="assets/categoria-higiene-r07.webp" alt="" loading="lazy" width="450" height="450"><span class="fr-guide-tags"><span>Perros</span><span>Higiene dental</span></span><strong>Cómo cuidar los dientes de tu perro</strong><span class="fr-guide-overlay" aria-hidden="true">Leer la guía →</span></a>
+        <a class="item guide-card" data-tags="perro gato limpieza pelos tapizado sillón sofá alfombra" href="guias/como-sacar-pelos-del-sillon/"><img src="assets/guia-pelo-r04.webp" alt="" loading="lazy" width="620" height="620"><div class="fr-guide-copy"><strong>Cómo sacar pelos del sillón sin dañar la tela</strong><span class="fr-guide-tags"><span>Hogar</span><span>Limpieza de telas</span></span></div><span class="fr-guide-overlay" aria-hidden="true">Leer la guía →</span></a>
+        <a class="item guide-card" data-tags="perro perros juguete juguetes juego estrés ansiedad aburrimiento enriquecimiento" href="guias/juguetes-para-perros-estres/"><img src="assets/categoria-juego-r07.webp" alt="" loading="lazy" width="450" height="450"><div class="fr-guide-copy"><strong>Qué juguete elegir si tu perro está inquieto</strong><span class="fr-guide-tags"><span>Perros</span><span>Juego</span></span></div><span class="fr-guide-overlay" aria-hidden="true">Leer la guía →</span></a>
+        <a class="item guide-card" data-tags="perro perros dental encías dientes boca cepillado higiene dentadura" href="guias/higiene-dental-perros/"><img src="assets/categoria-higiene-r07.webp" alt="" loading="lazy" width="450" height="450"><div class="fr-guide-copy"><strong>Cómo cuidar los dientes de tu perro</strong><span class="fr-guide-tags"><span>Perros</span><span>Higiene dental</span></span></div><span class="fr-guide-overlay" aria-hidden="true">Leer la guía →</span></a>
       </div>
       <div class="see-guides"><a class="pill" href="guias/">Ver más guías <span aria-hidden="true">→</span></a></div>
     </div>
@@ -121,19 +123,4 @@
 <a href="guias/"><span class="fr-help-art"><img src="assets/dibujos-r09/guias.svg" width="360" height="270" alt="" loading="lazy"></span><div><strong>Guías Firulete</strong><span>Consejos para el sillón, el paseo y el cuidado diario.</span></div><span aria-hidden="true">→</span></a></div>
 </section>
 </main>
-<footer class="site-footer" aria-label="Información de Firulete">
-  <div class="shell footer-lead">
-    <div><p class="label"><span></span> BAJO EL MISMO TECHO</p><h2>La vida con ellos <em>es mejor.</em></h2></div>
-    <a class="footer-cta" href="#destacados">Explorá las guías <span aria-hidden="true">→</span></a>
-  </div>
-  <div class="shell footer-main">
-    <div class="footer-identity">
-      <a href="#inicio" aria-label="Firulete y Amigos, inicio"><img src="assets/mismo-techo.svg" width="54" height="54" alt=""><strong>Firulete <i>y Amigos</i></strong></a>
-      <p>Ideas para compartir la casa con perros y gatos, del sillón al paseo.</p>
-    </div>
-    <nav aria-label="Por mascota"><h3>Por mascota</h3><a href="?mascota=perro#destacados">Perros</a><a href="?mascota=gato#destacados">Gatos</a><a href="#categorias">Ver categorías</a></nav>
-    <nav aria-label="Mundo Firulete"><h3>Mundo Firulete</h3><a href="#rutinas">La casa interactiva</a><a href="#destacados">Guías destacadas</a><a href="guias/como-sacar-pelos-del-sillon/">Guía de tapizados</a></nav>
-    <nav aria-label="Ayuda"><h3>Ayuda</h3><a href="ayuda/">Preguntas frecuentes</a><a href="ayuda/#compras">Compras y pagos</a><a href="envios-y-cambios/">Envíos y cambios</a><a href="privacidad/">Privacidad</a></nav>
-  </div>
-  <div class="shell footer-bottom"><p><span class="footer-dot"></span>Tienda en preparación. Aún no tomamos pedidos.</p><a href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a></div>
-</footer></body></html>
+<footer class="site-footer" aria-label="Información de Firulete"><div class="shell footer-lead"><div><p class="label"><span></span> BAJO EL MISMO TECHO</p><h2>La vida con ellos <em>es mejor.</em></h2></div><a class="footer-cta" href="/firulete-y-amigos/guias/">Explorá las guías <span aria-hidden="true">→</span></a></div><div class="shell footer-main"><div class="footer-identity"><a href="/firulete-y-amigos/" aria-label="Firulete y Amigos, inicio"><img src="/firulete-y-amigos/assets/mismo-techo.svg" width="54" height="54" alt=""><strong>Firulete <i>y Amigos</i></strong></a><p>Ideas para compartir la casa con perros y gatos, del sillón al paseo.</p></div><nav aria-label="Por mascota"><h3>Por mascota</h3><a href="/firulete-y-amigos/productos/?mascota=perro">Perros</a><a href="/firulete-y-amigos/productos/?mascota=gato">Gatos</a><a href="/firulete-y-amigos/#categorias">Ver categorías</a></nav><nav aria-label="Mundo Firulete"><h3>Mundo Firulete</h3><a href="/firulete-y-amigos/la-casa-firulete/">Sobre nosotros</a><a href="/firulete-y-amigos/#rutinas">La casa interactiva</a><a href="/firulete-y-amigos/guias/">Guías destacadas</a><a href="/firulete-y-amigos/guias/como-sacar-pelos-del-sillon/">Guía de tapizados</a></nav><nav aria-label="Ayuda"><h3>Ayuda</h3><a href="/firulete-y-amigos/ayuda/">Preguntas frecuentes</a><a href="/firulete-y-amigos/ayuda/#compras">Compras y pagos</a><a href="/firulete-y-amigos/envios-y-cambios/">Envíos y cambios</a><a href="/firulete-y-amigos/privacidad/">Privacidad</a></nav></div><div class="shell footer-bottom"><p><span class="footer-dot"></span>Tienda en preparación. Aún no tomamos pedidos.</p><a href="#inicio">Volver arriba <span aria-hidden="true">↑</span></a></div></footer></body></html>

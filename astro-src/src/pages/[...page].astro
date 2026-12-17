@@ -1,10 +1,12 @@
 ---
 import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
 export function getStaticPaths(){
  const source=import.meta.glob('../data/*.json',{eager:true,import:'default'});
  return Object.values(source).map(doc=>({params:{page:doc.path||undefined},props:{doc}}));
 }
 const {doc}=Astro.props;
+const pageBody=doc.body.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/gi, "");
 const root=import.meta.env.BASE_URL.replace(/\/?$/,'/');
 ---
 <!doctype html>
@@ -13,10 +15,12 @@ const root=import.meta.env.BASE_URL.replace(/\/?$/,'/');
   <meta charset="utf-8" />
   <Fragment set:html={doc.head} />
   <link rel="stylesheet" href={root+'astro-shared-r08.css'} />
+  <link rel="stylesheet" href={root+'fr-footer-r20.css'} />
   <script is:inline defer src={root+'astro-shared-r08.js'}></script>
 </head>
 <body class={doc.bodyClass || undefined}>
   <Header route={doc.path} />
-  <Fragment set:html={doc.body} />
+  <Fragment set:html={pageBody} />
+  <Footer />
 </body>
 </html>
